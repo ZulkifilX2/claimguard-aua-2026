@@ -1,0 +1,101 @@
+/* ClaimGuard: local assets only; no external fonts or network requests. */
+:root {
+  color-scheme: dark;
+  --cg-bg: #08111f;
+  --cg-panel: #101d2f;
+  --cg-border: #2b3e55;
+  --cg-text: #f3f7fc;
+  --cg-muted: #b0c0d3;
+  --cg-green: #58e0b0;
+}
+
+.stApp {
+  background: radial-gradient(ellipse at 80% 0%, #12302f 0%, transparent 40%), var(--cg-bg);
+  color: var(--cg-text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+[data-testid="stHeader"] { background: var(--cg-bg); }
+[data-testid="stExpandSidebarButton"] span, [data-testid="stCollapseSidebarButton"] span { color: var(--cg-muted) !important; }
+[data-testid="stMainBlockContainer"] { max-width: 1480px; padding-top: 2.7rem; padding-bottom: 2rem; }
+[data-testid="stSidebar"] { background: #0c1727; border-right: 1px solid var(--cg-border); }
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] { color: var(--cg-text); }
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] { gap: 0.8rem; }
+
+h1, h2, h3 { color: var(--cg-text) !important; letter-spacing: -0.035em; }
+h1 { font-size: clamp(2.3rem, 4.2vw, 3.7rem) !important; font-weight: 750 !important; line-height: 1.12 !important; padding-bottom: 0.7rem !important; }
+h3 { font-size: 1.3rem !important; }
+p, li, label, [data-testid="stWidgetLabel"] p { color: var(--cg-text); }
+[data-testid="stCaptionContainer"] p { color: var(--cg-muted) !important; line-height: 1.6; }
+.hero-copy { color: var(--cg-muted); font-size: 1.12rem; line-height: 1.65; max-width: 740px; margin-bottom: 1.4rem; }
+.eyebrow { font-size: 0.69rem; font-weight: 750; letter-spacing: 0.14em; color: var(--cg-green); line-height: 1.6; }
+.brand-mark { color: var(--cg-green); font-size: 1.5rem; font-weight: 850; letter-spacing: -0.05em; padding-top: 0.8rem; }
+.brand-mark span { color: var(--cg-text); font-size: 0.78rem; letter-spacing: 0.08em; margin-left: 0.4rem; }
+.scope-strip { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-bottom: 1.9rem; }
+.scope-strip span { border: 1px solid #355268; border-radius: 5px; background: #102336; color: #ceddea; font-size: 0.64rem; letter-spacing: 0.09em; padding: 0.45rem 0.65rem; font-weight: 650; }
+
+.st-key-request_panel, .st-key-outcome_panel, .st-key-trace_panel,
+[class*="st-key-trace_call_"] {
+  border-color: var(--cg-border) !important;
+  background: var(--cg-panel);
+  border-radius: 12px;
+}
+[data-testid="stForm"] { border: 0; padding: 0; }
+[data-testid="stTextArea"] textarea {
+  background: #0a1423 !important;
+  color: var(--cg-text) !important;
+  border: 1px solid #456078 !important;
+  border-radius: 8px;
+  line-height: 1.65;
+  caret-color: var(--cg-green);
+}
+[data-testid="stTextArea"] textarea::placeholder { color: #a6b8cb !important; opacity: 1; }
+[data-testid="stSelectbox"] [data-baseweb="select"] > div { background: #0a1423; color: var(--cg-text); border-color: #456078; }
+[data-testid="stSelectbox"] [role="group"],
+[data-testid="stSelectbox"] input, [data-testid="stSelectbox"] button {
+  background: #0a1423 !important;
+  color: var(--cg-text) !important;
+  border-color: #456078 !important;
+}
+[data-testid="stSelectbox"] svg { fill: var(--cg-muted); }
+[role="listbox"], [role="option"] { background: #14253a !important; color: var(--cg-text) !important; }
+[data-testid="stBaseButton-primary"], [data-testid="stBaseButton-primaryFormSubmit"] {
+  background: var(--cg-green) !important;
+  border: 1px solid var(--cg-green) !important;
+  min-height: 3rem;
+  border-radius: 7px;
+}
+[data-testid="stBaseButton-primary"] p, [data-testid="stBaseButton-primaryFormSubmit"] p { color: #06251c !important; font-weight: 750; }
+[data-testid="stBaseButton-secondary"] { color: var(--cg-text); border-color: #456078; background: #12263a; }
+button:focus-visible, textarea:focus-visible, [role="combobox"]:focus-visible { outline: 3px solid var(--cg-green) !important; outline-offset: 3px; }
+[data-testid="stText"] { color: var(--cg-text); white-space: pre-wrap; overflow-wrap: anywhere; font-family: inherit; line-height: 1.75; }
+[data-testid="stMetricLabel"] p { color: var(--cg-muted); font-size: 0.75rem; }
+[data-testid="stMetricValue"] { color: var(--cg-text); font-size: clamp(0.95rem, 1.5vw, 1.35rem); }
+[data-testid="stCode"], [data-testid="stJson"] { color-scheme: dark; }
+[data-testid="stCode"] pre, [data-testid="stJson"] { background: #0a1423 !important; color: var(--cg-text) !important; }
+[data-testid="stExpander"] { border-color: var(--cg-border); background: #0b1626; border-radius: 8px; }
+[data-testid="stExpander"] summary { color: var(--cg-text); }
+[data-testid="stAlertContainer"] { border-radius: 7px; border: 1px solid #345878; background: #122e45; }
+[data-testid="stAlertContainer"]:has([data-testid="stAlertContentSuccess"]) { background: #10392e; border-color: #297b5e; }
+[data-testid="stAlertContainer"]:has([data-testid="stAlertContentWarning"]) { background: #3c2e13; border-color: #90702c; }
+[data-testid="stAlertContainer"]:has([data-testid="stAlertContentError"]) { background: #431f2b; border-color: #a94860; }
+[data-testid="stAlertContentInfo"] p { color: #c4e3ff !important; }
+[data-testid="stAlertContentSuccess"] p { color: #a7f3d0 !important; }
+[data-testid="stAlertContentWarning"] p { color: #ffe0a0 !important; }
+[data-testid="stAlertContentError"] p { color: #ffc0cc !important; }
+.empty-state { padding: 1.5rem 0.3rem 1.8rem; }
+.empty-state h3 { margin: 0.8rem 0 0.7rem; max-width: 390px; line-height: 1.45; }
+.empty-state p { color: var(--cg-muted); max-width: 460px; line-height: 1.75; font-size: 0.95rem; }
+hr { border-color: var(--cg-border) !important; }
+
+@media (max-width: 850px) {
+  [data-testid="stMainBlockContainer"] { padding: 4.6rem 1rem 1.4rem; }
+  .scope-strip { margin-bottom: 1rem; }
+  [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] [data-testid="stTextArea"]) { flex-direction: column; }
+  [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] [data-testid="stTextArea"]) > [data-testid="stColumn"] { width: 100%; flex: 1 1 100%; }
+  [data-testid="stMetricValue"] { font-size: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
