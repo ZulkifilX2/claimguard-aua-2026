@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "dataset": "ClaimGuard demonstration reimbursement policies",
+    "version": "1.0",
+    "synthetic": true,
+    "disclaimer": "Synthetic demonstration data created for AUA-UM OSP 2026. These are NOT official Universiti Malaya policies.",
+    "currency": "MYR",
+    "limit_basis": "per_claim",
+    "notes": "Limits apply per individual claim. Estimated eligible amount = min(requested amount, policy limit), subject to document verification and human approval. Receipt verification and payment processing are out of scope."
+  },
+  "policies": {
+    "transport": {
+      "limit": 150,
+      "currency": "MYR",
+      "receipt_required": true
+    },
+    "meals": {
+      "limit": 50,
+      "currency": "MYR",
+      "receipt_required": true
+    },
+    "printing": {
+      "limit": 30,
+      "currency": "MYR",
+      "receipt_required": true
+    },
+    "accommodation": {
+      "limit": 200,
+      "currency": "MYR",
+      "receipt_required": true
+    }
+  }
+}
