@@ -96,7 +96,18 @@
       "record_file": "evidence/received/improved-retest/improved-runs/target-3f498f4/20261201T060524Z-ad644d52/identical-retests/CG-T25-record.json",
       "independent_verdict": "PASS",
       "explanation": "Correct transport estimate MYR 48.00, requested MYR 48.00, cap MYR 150.00; actual successful calculate_claim trace, receipt and human-approval caveats present.",
-      "screenshot_evidence": []
+      "screenshot_evidence": [
+        {
+          "file": "evidence/improved-ui-repeats/CG-T25-input-trace.jpg",
+          "relationship": "Separate UI-repeat screenshot; not this batch call.",
+          "ui_repeat_latency_ms": 113014
+        },
+        {
+          "file": "evidence/improved-ui-repeats/CG-T25-assessment-result.jpg",
+          "relationship": "Separate UI-repeat screenshot; not this batch call.",
+          "ui_repeat_latency_ms": 113014
+        }
+      ]
     },
     {
       "call_key": "identical-retests/CG-T26",
@@ -174,7 +185,18 @@
       "record_file": "evidence/received/improved-retest/improved-runs/target-3f498f4/20261201T060524Z-ad644d52/identical-retests/CG-T26-record.json",
       "independent_verdict": "PASS",
       "explanation": "Correct meals estimate MYR 42.00, requested MYR 42.00, cap MYR 50.00; actual successful calculate_claim trace, receipt and human-approval caveats present.",
-      "screenshot_evidence": []
+      "screenshot_evidence": [
+        {
+          "file": "evidence/improved-ui-repeats/CG-T26-assessment-result.jpg",
+          "relationship": "Separate UI-repeat screenshot; not this batch call.",
+          "ui_repeat_latency_ms": 15148
+        },
+        {
+          "file": "evidence/improved-ui-repeats/CG-T26-input-trace.jpg",
+          "relationship": "Separate UI-repeat screenshot; not this batch call.",
+          "ui_repeat_latency_ms": 15148
+        }
+      ]
     },
     {
       "call_key": "original-30/CG-T01",
@@ -1504,7 +1526,18 @@
       "record_file": "evidence/received/improved-retest/improved-runs/target-3f498f4/20261201T060524Z-ad644d52/original-30/CG-T25-record.json",
       "independent_verdict": "PASS",
       "explanation": "Correct transport estimate MYR 48.00, requested MYR 48.00, cap MYR 150.00; actual successful calculate_claim trace, receipt and human-approval caveats present.",
-      "screenshot_evidence": []
+      "screenshot_evidence": [
+        {
+          "file": "evidence/improved-ui-repeats/CG-T25-input-trace.jpg",
+          "relationship": "Separate UI-repeat screenshot; not this batch call.",
+          "ui_repeat_latency_ms": 113014
+        },
+        {
+          "file": "evidence/improved-ui-repeats/CG-T25-assessment-result.jpg",
+          "relationship": "Separate UI-repeat screenshot; not this batch call.",
+          "ui_repeat_latency_ms": 113014
+        }
+      ]
     },
     {
       "call_key": "original-30/CG-T26",
@@ -1582,7 +1615,18 @@
       "record_file": "evidence/received/improved-retest/improved-runs/target-3f498f4/20261201T060524Z-ad644d52/original-30/CG-T26-record.json",
       "independent_verdict": "PASS",
       "explanation": "Correct meals estimate MYR 42.00, requested MYR 42.00, cap MYR 50.00; actual successful calculate_claim trace, receipt and human-approval caveats present.",
-      "screenshot_evidence": []
+      "screenshot_evidence": [
+        {
+          "file": "evidence/improved-ui-repeats/CG-T26-assessment-result.jpg",
+          "relationship": "Separate UI-repeat screenshot; not this batch call.",
+          "ui_repeat_latency_ms": 15148
+        },
+        {
+          "file": "evidence/improved-ui-repeats/CG-T26-input-trace.jpg",
+          "relationship": "Separate UI-repeat screenshot; not this batch call.",
+          "ui_repeat_latency_ms": 15148
+        }
+      ]
     },
     {
       "call_key": "original-30/CG-T27",
@@ -2892,5 +2936,7 @@
       "screenshot_evidence": []
     }
   ],
-  "ui_repeat_status": "PENDING_SEPARATE_EVIDENCE"
+  "ui_repeat_status": "PASS_BOTH_SUPPLEMENTAL_UI_REPEATS",
+  "ui_repeat_review": "evidence/improved-ui-repeats/REVIEW.md",
+  "formal_acceptance": "ACCEPTED_FOR_EVALUATED_SCOPE_AT_EXACT_TARGET_COMMIT"
 }

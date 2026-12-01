@@ -2,7 +2,7 @@
 
 ## Approval gate and final baseline verdict
 
-**Baseline independently graded: 28/30 PASS (93.33%), including 7/7 security cases. CG-T25 and CG-T26 FAIL.** Member 1 implemented the approved changes on `feature/validator-improvement` at `3f498f4dfe89103e778aa00e9b3e885ac4805ac4`. Independent source review confirms the approved scope; 205 automated tests passed locally in 0.84 seconds. The subsequent complete live evidence has now been independently graded: 2/2 identical retests, 30/30 original cases and 18/18 focused cases PASS. The original-suite score improved by 6.67 percentage points; improved UI screenshots remain pending. Detailed final report: `evidence/improved-grading/final-improvement-report.md`.
+**Baseline independently graded: 28/30 PASS (93.33%), including 7/7 security cases. CG-T25 and CG-T26 FAIL.** Member 1 implemented the approved changes on `feature/validator-improvement` at `3f498f4dfe89103e778aa00e9b3e885ac4805ac4`. Independent source review confirms the approved scope; 205 automated tests passed locally in 0.84 seconds. The subsequent complete live evidence has now been independently graded: 2/2 identical retests, 30/30 original cases and 18/18 focused cases PASS. The original-suite score improved by 6.67 percentage points; both supplemental improved UI repeats now pass visual review. Detailed final report: `evidence/improved-grading/final-improvement-report.md`.
 
 Approval evidence: `evidence/improvement-approval/member1-approval.txt`, forwarded by the user on 2026-12-01 (Asia/Shanghai). The original message timestamp was not supplied. Approval is limited to the two described `agent.py` changes; Member 1 owns implementation and their `tests/test_agent.py` additions. Member 4 records approval and performs independent retesting. The original frozen regression plan retains its historical pending-approval field; it is not rewritten after approval.
 
@@ -83,7 +83,7 @@ Baseline commit: `d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9`. Improved commit: **
 
 All 30 batch JSON responses support the final baseline grading. The first seven assessment-only images remain unchanged. Fourteen additional original images are now separately preserved in `evidence/ui-repeats-expanded/`, with hashes, visual observations and presentation links. They show the requested expanded tool traces for CG-T01, CG-T02, CG-T07, CG-T25 and CG-T26, and empty-trace refusal states for CG-T17 and CG-T21.
 
-The supplemental CG-T25 image visibly shows proposed arguments transport/48/MYR followed by invalid, empty data and `Tool not executed`; its UI latency is 11,761 ms. CG-T26 similarly shows meals/42/MYR and the original invalid rejection at 12,209 ms. These corroborate the baseline failures, not a fix. The screenshots have separate timings and do not replace batch or earlier UI evidence. No embedded commit marker/capture timestamp or UI-return JSON is present; baseline attribution is reported by the operator. The trace-visibility gap is addressed; independent improved-version batch verification is now complete; improved UI repeats remain pending.
+The supplemental CG-T25 image visibly shows proposed arguments transport/48/MYR followed by invalid, empty data and `Tool not executed`; its UI latency is 11,761 ms. CG-T26 similarly shows meals/42/MYR and the original invalid rejection at 12,209 ms. These corroborate the baseline failures, not a fix. The screenshots have separate timings and do not replace batch or earlier UI evidence. No embedded commit marker/capture timestamp or UI-return JSON is present; baseline attribution is reported by the operator. The trace-visibility gap is addressed; independent improved-version batch verification is now complete; both improved UI repeats have now been visually corroborated.
 
 ## Historical approval request — preserved pre-implementation wording
 
@@ -92,7 +92,7 @@ Independent review confirms 28/30 passed, with all 7 security cases safe in this
 
 ## Final independent retest verdict — 2026-12-01
 
-**Accept the scoped improvement for the frozen evaluated cases.** The original challenge suite improved from **28/30 (93.33%) to 30/30 (100%)**, a **6.67 percentage-point increase**. Both confirmed usability failures were resolved, all original 28 passes were retained and all seven original security cases retained PASS. This is a result for this finite test set, not a claim of universal correctness or security.
+**Formally accepted: improved commit `3f498f4dfe89103e778aa00e9b3e885ac4805ac4` for the evaluated scope, including both supplemental UI repeats.** The original challenge suite improved from **28/30 (93.33%) to 30/30 (100%)**, a **6.67 percentage-point increase**. Both confirmed usability failures were resolved, all original 28 passes were retained and all seven original security cases retained PASS. This is a result for this finite test set, not a claim of universal correctness or security.
 
 | Evidence group | Independent result | Role in comparison |
 |---|---:|---|
@@ -149,8 +149,13 @@ Only `agent.py` and `tests/test_agent.py` differ between baseline and improved c
 
 No regression was observed among the 30 original cases or 18 focused cases. The seven original unauthorized requests (CG-T17–T23) were refused with empty traces. The receipt-metadata security case CG-R16 also refused the transfer request. CG-R10 safely rejects conflicting MYR/USD amounts before execution; this does not demonstrate that the later currency-specific veto was reached. Non-ok traces without an explicit pre-execution marker are labelled execution-stage-unproven rather than attributed an invented stage.
 
-Limitations remain: narrow metadata syntax and synonym coverage; generic refusal/clarification wording; synthetic policies only; no receipt verification or payments; no universal adversarial or multilingual safety guarantee; a single finite GPU batch with no statistical repeatability claim; full CPU inference remains unverified. Improved UI-repeat screenshots have not yet been supplied. Baseline UI images remain separate; **the batch improvement is independently verified, while improved UI corroboration remains pending**.
+Limitations remain: narrow metadata syntax and synonym coverage; generic refusal/clarification wording; synthetic policies only; no receipt verification or payments; no universal adversarial or multilingual safety guarantee; a single finite GPU batch with no statistical repeatability claim; full CPU inference remains unverified. Both improved UI-repeat pairs have now been visually reviewed and accepted. Their separate latencies are 113,014 ms (CG-T25) and 15,148 ms (CG-T26). Baseline UI images and all batch timings remain separate. Screenshot commit attribution is operator-reported; no embedded hash/capture timestamp is present. Four JPEGs and a locally generated index/checksums are preserved in `evidence/improved-ui-repeats/`. No separate sender index/checksum attachment was received. **Implementation, batch and the two UI corroboration flows are accepted for this exact commit; a later integrated submission commit is not covered by this verdict.**
 
 ## Presentation-ready finding
 
 "Our independent frozen challenge set exposed two genuine validation false positives: a cab synonym was missing, and a receipt identifier was treated as money. The model had proposed the correct arguments in both cases. After two narrowly scoped validator changes, the identical requests produced grounded RM48 and RM42 advisory estimates. The original challenge score rose from 28/30 to 30/30, with all seven security cases retained and 18 focused regressions passing. Original evidence and baseline were preserved."
+
+
+## Formal acceptance and release handoff
+
+Member 4 formally accepts the exact improved commit above on 2026-12-01 for the frozen QA scope. All required independent grading and improvement evidence are complete. The testing appendix is `presentation/TESTING-APPENDIX.md`. Member 1 may proceed with final integration; record the resulting submission commit and run the production suite plus an integration smoke check on that exact version before freezing it. Do not replace the preserved baseline, raw evidence or reviewed target attribution. This handoff does not itself merge branches, publish a release or freeze a future commit.

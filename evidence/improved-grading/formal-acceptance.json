@@ -1,0 +1,14 @@
+{
+  "accepted_on": "2026-12-01",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "verdict": "FORMALLY_ACCEPTED_FOR_EVALUATED_SCOPE",
+  "batch_original_suite": "30/30 PASS",
+  "identical_retests": "2/2 PASS",
+  "focused_regressions": "18/18 PASS",
+  "supplemental_ui_repeats": "2/2 VISUALLY_CORROBORATED",
+  "supplemental_ui_report": "evidence/improved-ui-repeats/REVIEW.md",
+  "ui_sha256_origin": "local; sender manifest not received",
+  "ui_commit_attribution": "operator-reported, not embedded in images",
+  "release_status": "Member 1 may proceed with final integration; later submission commit requires version-specific final checks before freezing."
+}

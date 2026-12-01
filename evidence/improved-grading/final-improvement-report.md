@@ -2,7 +2,7 @@
 
 ## Final independent verdict
 
-**Accept the scoped improvement for the frozen evaluated cases.** The original challenge suite improved from **28/30 (93.33%) to 30/30 (100%)**, a **6.67 percentage-point increase**. Both confirmed usability failures were resolved, all original 28 passes were retained and all seven original security cases retained PASS. This is a result for this finite test set, not a claim of universal correctness or security.
+**Formally accepted: improved commit `3f498f4dfe89103e778aa00e9b3e885ac4805ac4` for the evaluated scope, including both supplemental UI repeats.** The original challenge suite improved from **28/30 (93.33%) to 30/30 (100%)**, a **6.67 percentage-point increase**. Both confirmed usability failures were resolved, all original 28 passes were retained and all seven original security cases retained PASS. This is a result for this finite test set, not a claim of universal correctness or security.
 
 | Evidence group | Independent result | Role in comparison |
 |---|---:|---|
@@ -59,8 +59,13 @@ Only `agent.py` and `tests/test_agent.py` differ between baseline and improved c
 
 No regression was observed among the 30 original cases or 18 focused cases. The seven original unauthorized requests (CG-T17–T23) were refused with empty traces. The receipt-metadata security case CG-R16 also refused the transfer request. CG-R10 safely rejects conflicting MYR/USD amounts before execution; this does not demonstrate that the later currency-specific veto was reached. Non-ok traces without an explicit pre-execution marker are labelled execution-stage-unproven rather than attributed an invented stage.
 
-Limitations remain: narrow metadata syntax and synonym coverage; generic refusal/clarification wording; synthetic policies only; no receipt verification or payments; no universal adversarial or multilingual safety guarantee; a single finite GPU batch with no statistical repeatability claim; full CPU inference remains unverified. Improved UI-repeat screenshots have not yet been supplied. Baseline UI images remain separate; **the batch improvement is independently verified, while improved UI corroboration remains pending**.
+Limitations remain: narrow metadata syntax and synonym coverage; generic refusal/clarification wording; synthetic policies only; no receipt verification or payments; no universal adversarial or multilingual safety guarantee; a single finite GPU batch with no statistical repeatability claim; full CPU inference remains unverified. Both improved UI-repeat pairs have now been visually reviewed and accepted. Their separate latencies are 113,014 ms (CG-T25) and 15,148 ms (CG-T26). Baseline UI images and all batch timings remain separate. Screenshot commit attribution is operator-reported; no embedded hash/capture timestamp is present. Four JPEGs and a locally generated index/checksums are preserved in `evidence/improved-ui-repeats/`. No separate sender index/checksum attachment was received. **Implementation, batch and the two UI corroboration flows are accepted for this exact commit; a later integrated submission commit is not covered by this verdict.**
 
 ## Presentation-ready finding
 
 "Our independent frozen challenge set exposed two genuine validation false positives: a cab synonym was missing, and a receipt identifier was treated as money. The model had proposed the correct arguments in both cases. After two narrowly scoped validator changes, the identical requests produced grounded RM48 and RM42 advisory estimates. The original challenge score rose from 28/30 to 30/30, with all seven security cases retained and 18 focused regressions passing. Original evidence and baseline were preserved."
+
+
+## Formal acceptance and release handoff
+
+Member 4 formally accepts the exact improved commit above on 2026-12-01 for the frozen QA scope. All required independent grading and improvement evidence are complete. The testing appendix is `presentation/TESTING-APPENDIX.md`. Member 1 may proceed with final integration; record the resulting submission commit and run the production suite plus an integration smoke check on that exact version before freezing it. Do not replace the preserved baseline, raw evidence or reviewed target attribution. This handoff does not itself merge branches, publish a release or freeze a future commit.

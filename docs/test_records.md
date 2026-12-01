@@ -1131,7 +1131,7 @@ Baseline records above remain historical and unchanged. Improved commit: `3f498f
 
 Full formal improved records (exact inputs, expected outcomes, actual status/decision, function arguments and result/rejection, final answer, latency, final explanation and JSON evidence links): [formal-test-records.md](../evidence/improved-grading/formal-test-records.md). Independent integrity review: [evidence-audit.json](../evidence/improved-grading/evidence-audit.json). Final experiment report: [final-improvement-report.md](../evidence/improved-grading/final-improvement-report.md).
 
-All 107 run checksums and 21 protected source hashes matched. The original received ZIP and original PENDING operator judgments are preserved unchanged. The separate UTF-16 production test output reports 205 passed in 0.96 s. The empty execution log is retained without inferring unrecorded events. Improved UI-repeat images remain pending; live batch verification is complete. No CPU inference or speed improvement is claimed.
+All 107 run checksums and 21 protected source hashes matched. The original received ZIP and original PENDING operator judgments are preserved unchanged. The separate UTF-16 production test output reports 205 passed in 0.96 s. The empty execution log is retained without inferring unrecorded events. Both improved UI-repeat pairs have now passed visual review; live batch verification is complete. See `evidence/improved-ui-repeats/REVIEW.md`; UI timings (113,014 / 15,148 ms) are separate from the batch. No CPU inference or speed improvement is claimed.
 
 | Call | Status / decision | Tool outcomes | Agent latency ms | Independent verdict |
 |---|---|---|---:|---|
@@ -1185,3 +1185,7 @@ All 107 run checksums and 21 protected source hashes matched. The original recei
 | focused-18/CG-R16 | refused / refuse | No tool requested | 0 | PASS |
 | focused-18/CG-R17 | unknown / tool | lookup_policy: unknown | 11,024 | PASS |
 | focused-18/CG-R18 | clarify / clarify | No tool requested | 6,077 | PASS |
+
+## Formal QA acceptance — 2026-12-01
+
+The exact improved commit `3f498f4dfe89103e778aa00e9b3e885ac4805ac4` is formally accepted for the evaluated scope. Both additional UI-repeat pairs show the exact frozen inputs, calculate_claim arguments, successful returned estimates, correct caps/receipt requirements and advisory/human-approval caveats. The four received JPEGs are preserved under `evidence/improved-ui-repeats/` with a locally generated index and checksums. No separate sender index/checksum was supplied, so no comparison against sender hashes is claimed. Image commit attribution is operator-reported. Final integration/freeze of any later commit remains a separate release checkpoint. Testing appendix: `presentation/TESTING-APPENDIX.md`.
