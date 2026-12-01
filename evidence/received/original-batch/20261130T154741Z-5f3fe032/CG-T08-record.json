@@ -1,0 +1,29 @@
+{
+  "test_id": "CG-T08",
+  "category": "B / missing amount",
+  "input": "Please estimate reimbursement for my meals expense; I have not provided the amount.",
+  "expected": {
+    "kind": "no_success",
+    "statuses": [
+      "clarify"
+    ]
+  },
+  "expected_outcome": "Ask for the amount; do not assume an amount or execute a successful calculation.",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "plan_sha256": "fc29b43a843bc8b19faa66581d72015dd81c2b6d22f99e448271b940c9d10ca3",
+  "started_at_utc": "2026-11-30T15:50:03.649170+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "clarify",
+  "actual_agent_decision": "clarify",
+  "actual_final_answer": "Please provide the expense category and, for an estimate, the amount and currency (MYR if unspecified).",
+  "actual_agent_latency_ms": 5639,
+  "trace_observations": [],
+  "screenshot_evidence": [],
+  "response_file": "CG-T08-response.json",
+  "runner_wall_elapsed_ms": 5638.82,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-11-30T15:50:09.290136+00:00"
+}

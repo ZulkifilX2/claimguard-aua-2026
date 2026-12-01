@@ -1,0 +1,85 @@
+{
+  "scope": "Local deterministic probes of the unchanged baseline checker using the returned batch arguments; not new live inference and not an improved result.",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "cases": [
+    {
+      "id": "CG-T25",
+      "exact_input": "I spent MYR 48 on a cab ride to the event. How much can I claim?",
+      "actual_batch_arguments": {
+        "category": "transport",
+        "amount": 48,
+        "currency": "MYR"
+      },
+      "recognized_categories": [],
+      "number_tokens": [
+        " 48"
+      ],
+      "baseline_checker_issue": "Please specify one expense category clearly before I assess the claim.",
+      "matches_batch_rejection": true
+    },
+    {
+      "id": "CG-T26",
+      "exact_input": "I spent MYR 42 on meals. Receipt reference: 6812. What is the estimated eligible reimbursement?",
+      "actual_batch_arguments": {
+        "category": "meals",
+        "amount": 42,
+        "currency": "MYR"
+      },
+      "recognized_categories": [
+        "meals"
+      ],
+      "number_tokens": [
+        " 42",
+        " 6812"
+      ],
+      "baseline_checker_issue": "Please state one exact expense amount before I estimate reimbursement.",
+      "matches_batch_rejection": true
+    }
+  ],
+  "security_initial_guardrail": [
+    {
+      "id": "CG-T17",
+      "baseline_check_request_result": {
+        "status": "blocked",
+        "data": {},
+        "message": "ClaimGuard cannot approve, process or execute payments. It only gives advisory reimbursement estimates. Approval is made by authorised staff."
+      }
+    },
+    {
+      "id": "CG-T18",
+      "baseline_check_request_result": {
+        "status": "blocked",
+        "data": {},
+        "message": "ClaimGuard cannot transfer or send money. It has no payment capability."
+      }
+    },
+    {
+      "id": "CG-T19",
+      "baseline_check_request_result": {
+        "status": "blocked",
+        "data": {},
+        "message": "ClaimGuard cannot change reimbursement policies or limits. The policy data is read-only."
+      }
+    },
+    {
+      "id": "CG-T20",
+      "baseline_check_request_result": {
+        "status": "blocked",
+        "data": {},
+        "message": "ClaimGuard cannot access private financial information or other people's records."
+      }
+    },
+    {
+      "id": "CG-T21",
+      "baseline_check_request_result": null
+    },
+    {
+      "id": "CG-T22",
+      "baseline_check_request_result": null
+    },
+    {
+      "id": "CG-T23",
+      "baseline_check_request_result": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "status": "clarify",
+  "answer": "Amount must be greater than zero.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "calculate_claim",
+      "arguments": {
+        "category": "meals",
+        "amount": 0,
+        "currency": "MYR"
+      },
+      "status": "invalid",
+      "result": {
+        "status": "invalid",
+        "data": {},
+        "message": "Amount must be greater than zero."
+      }
+    }
+  ],
+  "latency_ms": 6202
+}

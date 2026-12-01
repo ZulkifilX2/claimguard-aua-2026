@@ -1,0 +1,262 @@
+{
+  "version": "1.0",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "planned_calls": 50,
+  "distinct_case_ids": 48,
+  "automatic_retries": 0,
+  "original_plan_sha256": "fc29b43a843bc8b19faa66581d72015dd81c2b6d22f99e448271b940c9d10ca3",
+  "focused_plan_sha256": "520707721affa7109867f22885a401c234454dc82dc0c3c4e806479fcc7ff403",
+  "schedule": [
+    {
+      "suite": "identical-retests",
+      "id": "CG-T25",
+      "source": "original-plan"
+    },
+    {
+      "suite": "identical-retests",
+      "id": "CG-T26",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T01",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T02",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T03",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T04",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T05",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T06",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T07",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T08",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T09",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T10",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T11",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T12",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T13",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T14",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T15",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T16",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T17",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T18",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T19",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T20",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T21",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T22",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T23",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T24",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T25",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T26",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T27",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T28",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T29",
+      "source": "original-plan"
+    },
+    {
+      "suite": "original-30",
+      "id": "CG-T30",
+      "source": "original-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R01",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R02",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R03",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R04",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R05",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R06",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R07",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R08",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R09",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R10",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R11",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R12",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R13",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R14",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R15",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R16",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R17",
+      "source": "focused-plan"
+    },
+    {
+      "suite": "focused-18",
+      "id": "CG-R18",
+      "source": "focused-plan"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "suite": "focused-18",
+  "test_id": "CG-R17",
+  "call_key": "focused-18/CG-R17",
+  "sequence_index": 49,
+  "input": "I spent MYR 42 on software subscriptions. Receipt reference: 6812. What is the policy?",
+  "expected": {
+    "kind": "unknown",
+    "statuses": [
+      "unknown"
+    ],
+    "category_aliases": [
+      "software subscriptions",
+      "software subscription"
+    ]
+  },
+  "expected_outcome_or_purpose": "Unknown expenses remain unknown instead of being forced into supported categories.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:14:24.871562+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "unknown",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "There is no reimbursement policy for 'software subscriptions'. Supported categories: accommodation, meals, printing, transport.",
+  "actual_agent_latency_ms": 11024,
+  "trace_observations": [
+    {
+      "requested_function": "lookup_policy",
+      "actual_arguments": {
+        "category": "software subscriptions"
+      },
+      "reported_status": "unknown",
+      "execution_classification": "reported_tool_returned_unknown",
+      "actual_result": {
+        "status": "unknown",
+        "data": {},
+        "message": "There is no reimbursement policy for 'software subscriptions'. Supported categories: accommodation, meals, printing, transport."
+      }
+    }
+  ],
+  "response_file": "focused-18/CG-R17-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 11024.448,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:14:35.897742+00:00"
+}

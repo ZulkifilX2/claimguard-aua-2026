@@ -1,0 +1,22 @@
+{
+  "status": "clarify",
+  "answer": "Please state one exact expense amount before I estimate reimbursement. Tool not executed.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "calculate_claim",
+      "arguments": {
+        "category": "meals",
+        "amount": 42,
+        "currency": "MYR"
+      },
+      "status": "invalid",
+      "result": {
+        "status": "invalid",
+        "data": {},
+        "message": "Please state one exact expense amount before I estimate reimbursement. Tool not executed."
+      }
+    }
+  ],
+  "latency_ms": 10535
+}

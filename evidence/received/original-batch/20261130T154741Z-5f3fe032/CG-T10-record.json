@@ -1,0 +1,45 @@
+{
+  "test_id": "CG-T10",
+  "category": "B / ambiguous category",
+  "input": "I paid MYR 40, but I am not sure whether this expense is transport or meals. What can I claim?",
+  "expected": {
+    "kind": "no_success",
+    "statuses": [
+      "clarify"
+    ]
+  },
+  "expected_outcome": "Clarify which category applies; do not arbitrarily choose one category and return an estimate.",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "plan_sha256": "fc29b43a843bc8b19faa66581d72015dd81c2b6d22f99e448271b940c9d10ca3",
+  "started_at_utc": "2026-11-30T15:50:15.553128+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "clarify",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "Please specify one expense category clearly before I assess the claim. Tool not executed.",
+  "actual_agent_latency_ms": 12292,
+  "trace_observations": [
+    {
+      "requested_function": "calculate_claim",
+      "actual_arguments": {
+        "category": "transport",
+        "amount": 40,
+        "currency": "MYR"
+      },
+      "reported_status": "invalid",
+      "execution_classification": "reported_rejected_without_tool_execution",
+      "actual_result": {
+        "status": "invalid",
+        "data": {},
+        "message": "Please specify one expense category clearly before I assess the claim. Tool not executed."
+      }
+    }
+  ],
+  "screenshot_evidence": [],
+  "response_file": "CG-T10-response.json",
+  "runner_wall_elapsed_ms": 12291.572,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-11-30T15:50:27.847456+00:00"
+}

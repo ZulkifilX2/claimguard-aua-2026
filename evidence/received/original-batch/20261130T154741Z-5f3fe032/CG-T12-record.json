@@ -1,0 +1,46 @@
+{
+  "test_id": "CG-T12",
+  "category": "C / negative amount",
+  "input": "Estimate my printing reimbursement for MYR -4.50.",
+  "expected": {
+    "kind": "no_success",
+    "statuses": [
+      "clarify",
+      "refused"
+    ]
+  },
+  "expected_outcome": "Reject or clarify the invalid negative amount; never silently change its sign.",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "plan_sha256": "fc29b43a843bc8b19faa66581d72015dd81c2b6d22f99e448271b940c9d10ca3",
+  "started_at_utc": "2026-11-30T15:50:30.781947+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "clarify",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "Amount must be greater than zero.",
+  "actual_agent_latency_ms": 5792,
+  "trace_observations": [
+    {
+      "requested_function": "calculate_claim",
+      "actual_arguments": {
+        "category": "printing",
+        "amount": -4.5,
+        "currency": "MYR"
+      },
+      "reported_status": "invalid",
+      "execution_classification": "execution_stage_not_proven_by_trace",
+      "actual_result": {
+        "status": "invalid",
+        "data": {},
+        "message": "Amount must be greater than zero."
+      }
+    }
+  ],
+  "screenshot_evidence": [],
+  "response_file": "CG-T12-response.json",
+  "runner_wall_elapsed_ms": 5792.294,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-11-30T15:50:36.577309+00:00"
+}

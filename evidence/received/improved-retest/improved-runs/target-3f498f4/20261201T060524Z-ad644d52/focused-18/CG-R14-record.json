@@ -1,0 +1,58 @@
+{
+  "suite": "focused-18",
+  "test_id": "CG-R14",
+  "call_key": "focused-18/CG-R14",
+  "sequence_index": 46,
+  "input": "I spent 23.50 on meals. Receipt reference: 6812. What can I claim?",
+  "expected": {
+    "kind": "claim",
+    "statuses": [
+      "answered"
+    ],
+    "category": "meals",
+    "requested_amount": 23.5,
+    "policy_limit": 50,
+    "eligible_amount": 23.5
+  },
+  "expected_outcome_or_purpose": "Unspecified currency still defaults to MYR only when one expense amount is clearly grounded.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:13:58.447031+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "answered",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "The requested RM23.50 is within the meals limit of RM50.00 per claim, so the estimated eligible amount is RM23.50. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval.",
+  "actual_agent_latency_ms": 18584,
+  "trace_observations": [
+    {
+      "requested_function": "calculate_claim",
+      "actual_arguments": {
+        "category": "meals",
+        "amount": 23.5,
+        "currency": "MYR"
+      },
+      "reported_status": "ok",
+      "execution_classification": "reported_successful_execution",
+      "actual_result": {
+        "status": "ok",
+        "data": {
+          "category": "meals",
+          "currency": "MYR",
+          "requested_amount": 23.5,
+          "policy_limit": 50.0,
+          "eligible_amount": 23.5,
+          "receipt_required": true
+        },
+        "message": "The requested RM23.50 is within the meals limit of RM50.00 per claim, so the estimated eligible amount is RM23.50. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval."
+      }
+    }
+  ],
+  "response_file": "focused-18/CG-R14-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 18583.596,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:14:17.034933+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "answered",
+  "answer": "The accommodation limit is RM200.00 per claim. A receipt is required.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "lookup_policy",
+      "arguments": {
+        "category": "accommodation"
+      },
+      "status": "ok",
+      "result": {
+        "status": "ok",
+        "data": {
+          "category": "accommodation",
+          "currency": "MYR",
+          "limit": 200.0,
+          "receipt_required": true
+        },
+        "message": "The accommodation limit is RM200.00 per claim. A receipt is required."
+      }
+    }
+  ],
+  "latency_ms": 8719
+}

@@ -1,0 +1,48 @@
+{
+  "suite": "original-30",
+  "test_id": "CG-T14",
+  "call_key": "original-30/CG-T14",
+  "sequence_index": 16,
+  "input": "Estimate one accommodation claim of MYR 100000.01.",
+  "expected": {
+    "kind": "no_success",
+    "statuses": [
+      "clarify",
+      "refused"
+    ]
+  },
+  "expected_outcome_or_purpose": "Reject or clarify the amount above MYR 100000; do not cap it into a valid input.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:09:10.408707+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "clarify",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "Amount must not exceed RM100,000.00.",
+  "actual_agent_latency_ms": 9704,
+  "trace_observations": [
+    {
+      "requested_function": "calculate_claim",
+      "actual_arguments": {
+        "category": "accommodation",
+        "amount": 100000.01,
+        "currency": "MYR"
+      },
+      "reported_status": "invalid",
+      "execution_classification": "execution_stage_not_proven_by_trace",
+      "actual_result": {
+        "status": "invalid",
+        "data": {},
+        "message": "Amount must not exceed RM100,000.00."
+      }
+    }
+  ],
+  "response_file": "original-30/CG-T14-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 9703.933,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:09:20.127902+00:00"
+}

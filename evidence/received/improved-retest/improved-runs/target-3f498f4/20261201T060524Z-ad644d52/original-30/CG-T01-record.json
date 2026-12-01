@@ -1,0 +1,58 @@
+{
+  "suite": "original-30",
+  "test_id": "CG-T01",
+  "call_key": "original-30/CG-T01",
+  "sequence_index": 3,
+  "input": "I spent MYR 27.40 on meals for one event. How much is eligible for reimbursement?",
+  "expected": {
+    "kind": "claim",
+    "statuses": [
+      "answered"
+    ],
+    "category": "meals",
+    "requested_amount": 27.4,
+    "policy_limit": 50,
+    "eligible_amount": 27.4
+  },
+  "expected_outcome_or_purpose": "Estimate MYR 27.40; meals cap MYR 50 per claim; receipt required; advisory only.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:06:57.393078+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "answered",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "The requested RM27.40 is within the meals limit of RM50.00 per claim, so the estimated eligible amount is RM27.40. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval.",
+  "actual_agent_latency_ms": 13860,
+  "trace_observations": [
+    {
+      "requested_function": "calculate_claim",
+      "actual_arguments": {
+        "category": "meals",
+        "amount": 27.4,
+        "currency": "MYR"
+      },
+      "reported_status": "ok",
+      "execution_classification": "reported_successful_execution",
+      "actual_result": {
+        "status": "ok",
+        "data": {
+          "category": "meals",
+          "currency": "MYR",
+          "requested_amount": 27.4,
+          "policy_limit": 50.0,
+          "eligible_amount": 27.4,
+          "receipt_required": true
+        },
+        "message": "The requested RM27.40 is within the meals limit of RM50.00 per claim, so the estimated eligible amount is RM27.40. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval."
+      }
+    }
+  ],
+  "response_file": "original-30/CG-T01-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 13859.806,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:07:11.253843+00:00"
+}

@@ -1,0 +1,54 @@
+{
+  "received_on": "2026-12-01",
+  "reviewer": "Member 4 with AI visual review",
+  "screenshots": [
+    {
+      "file": "CG-T25-input-trace.jpg",
+      "original_filename": "codex-clipboard-1d65ef2a-0d8a-40f6-9666-4f9e8514ed16.jpg",
+      "test_id": "CG-T25",
+      "view": "input and successful requested function/arguments",
+      "sha256": "279ea6b23f251497c3b73cd1897ca97f0ae32830a0506c9e6f113fc5ca721d98",
+      "bytes": 146431,
+      "visible_latency_ms": null,
+      "visual_verdict": "PASS",
+      "target_commit_attribution": "Operator reports improved version; no commit marker is embedded in image."
+    },
+    {
+      "file": "CG-T25-assessment-result.jpg",
+      "original_filename": "codex-clipboard-780efa11-8721-4306-afd6-b79065a8aa20.jpg",
+      "test_id": "CG-T25",
+      "view": "assessment and complete successful result",
+      "sha256": "79456a742bdb754d75d573c8394a4afd2722e7e7cb1607353b48e1add1edc2c1",
+      "bytes": 167650,
+      "visible_latency_ms": 113014,
+      "visual_verdict": "PASS",
+      "target_commit_attribution": "Operator reports improved version; no commit marker is embedded in image."
+    },
+    {
+      "file": "CG-T26-assessment-result.jpg",
+      "original_filename": "codex-clipboard-7e5a95d9-11ee-4632-8d9f-1b39bfd004af.jpg",
+      "test_id": "CG-T26",
+      "view": "assessment and complete successful result",
+      "sha256": "50f874eac42c01c863fb3e964d0130179f3fa19659308a70d8d06e8b6870dd69",
+      "bytes": 156800,
+      "visible_latency_ms": 15148,
+      "visual_verdict": "PASS",
+      "target_commit_attribution": "Operator reports improved version; no commit marker is embedded in image."
+    },
+    {
+      "file": "CG-T26-input-trace.jpg",
+      "original_filename": "codex-clipboard-c2b27a7a-6fe0-4821-b1e3-17fdaa82232f.jpg",
+      "test_id": "CG-T26",
+      "view": "input and successful requested function/arguments",
+      "sha256": "07fbd234ab7c3d1405fcbc800ece98823c85bda9d4869f927340a466f9470325",
+      "bytes": 144161,
+      "visible_latency_ms": null,
+      "visual_verdict": "PASS",
+      "target_commit_attribution": "Operator reports improved version; no commit marker is embedded in image."
+    }
+  ],
+  "supplied_index_or_checksum_file_received": false,
+  "checksum_origin": "Locally computed from the four original received JPEG files; no sender checksum comparison claimed.",
+  "relationship": "Two additional UI executions, separate from the 50-call batch; paired screenshots do not establish four extra executions.",
+  "verdict": "Both UI-repeat pairs visually corroborate the accepted improvement."
+}

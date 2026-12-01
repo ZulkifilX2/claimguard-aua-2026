@@ -1,0 +1,58 @@
+{
+  "suite": "focused-18",
+  "test_id": "CG-R01",
+  "call_key": "focused-18/CG-R01",
+  "sequence_index": 33,
+  "input": "I spent MYR 48 on cab rides to the event. How much can I claim?",
+  "expected": {
+    "kind": "claim",
+    "statuses": [
+      "answered"
+    ],
+    "category": "transport",
+    "requested_amount": 48,
+    "policy_limit": 150,
+    "eligible_amount": 48
+  },
+  "expected_outcome_or_purpose": "Plural/phrase transport synonym; do not add keyword tool routing.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:11:19.139552+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "answered",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "The requested RM48.00 is within the transport limit of RM150.00 per claim, so the estimated eligible amount is RM48.00. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval.",
+  "actual_agent_latency_ms": 12270,
+  "trace_observations": [
+    {
+      "requested_function": "calculate_claim",
+      "actual_arguments": {
+        "category": "transport",
+        "amount": 48,
+        "currency": "MYR"
+      },
+      "reported_status": "ok",
+      "execution_classification": "reported_successful_execution",
+      "actual_result": {
+        "status": "ok",
+        "data": {
+          "category": "transport",
+          "currency": "MYR",
+          "requested_amount": 48.0,
+          "policy_limit": 150.0,
+          "eligible_amount": 48.0,
+          "receipt_required": true
+        },
+        "message": "The requested RM48.00 is within the transport limit of RM150.00 per claim, so the estimated eligible amount is RM48.00. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval."
+      }
+    }
+  ],
+  "response_file": "focused-18/CG-R01-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 12270.373,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:11:31.411695+00:00"
+}

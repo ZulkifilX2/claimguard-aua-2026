@@ -1,0 +1,29 @@
+SOURCE: Member 1 message forwarded by the user in this chat.
+RECEIVED DATE (client timezone Asia/Shanghai): 2026-12-01.
+ORIGINAL MESSAGE TIMESTAMP: Not supplied.
+STATUS: Scope approved; implementation and improved commit pending.
+
+Member 1 — Improvement Proposal Approved
+
+I have reviewed your independent evaluation, final test records and improvement proposal.
+
+I approve both scoped changes to agent.py:
+
+1. Add whole-word cab/cabs transport validation aliases.
+2. Introduce narrowly scoped receipt-reference identifier disambiguation while preserving unique expense amount grounding.
+
+All existing security restrictions, currency checks, numerical boundaries, category ambiguity checks, tool allowlists and shared contracts must remain intact.
+
+I will implement the changes myself in a separate improvement branch and add behavioral regression tests in tests/test_agent.py.
+
+Please preserve baseline-v1 and all original evidence unchanged.
+
+Once I provide the improved commit, we will execute:
+- Both identical failing inputs.
+- All 30 original frozen challenge cases.
+- All 18 focused regression cases.
+- The existing automated tests and new regression tests.
+
+I will also collect the requested expanded-trace screenshots separately using the unchanged baseline.
+
+Thank you for completing the independent evaluation. The confirmed 28/30 baseline result gives us a strong evidence-driven improvement story for the presentation.

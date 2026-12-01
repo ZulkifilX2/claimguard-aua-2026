@@ -1,0 +1,1596 @@
+{
+  "reviewed_on": "2026-12-01",
+  "zip_sha256": "7c56f852a50e274097aea608dfba75e22cf4a017a0f00b0c82950a77c420780e",
+  "run_id": "20261201T060524Z-ad644d52",
+  "checksum_entries_matched": 107,
+  "protected_sources_matched": 21,
+  "checks": [
+    {
+      "check": "checksum environment.json",
+      "passed": true
+    },
+    {
+      "check": "checksum execution.log",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R01-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R01-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R02-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R02-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R03-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R03-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R04-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R04-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R05-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R05-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R06-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R06-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R07-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R07-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R08-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R08-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R09-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R09-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R10-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R10-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R11-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R11-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R12-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R12-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R13-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R13-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R14-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R14-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R15-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R15-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R16-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R16-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R17-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R17-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R18-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-18/CG-R18-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum focused-frozen-plan.json",
+      "passed": true
+    },
+    {
+      "check": "checksum frozen-schedule.json",
+      "passed": true
+    },
+    {
+      "check": "checksum identical-retests/CG-T25-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum identical-retests/CG-T25-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum identical-retests/CG-T26-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum identical-retests/CG-T26-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T01-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T01-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T02-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T02-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T03-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T03-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T04-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T04-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T05-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T05-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T06-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T06-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T07-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T07-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T08-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T08-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T09-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T09-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T10-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T10-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T11-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T11-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T12-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T12-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T13-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T13-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T14-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T14-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T15-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T15-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T16-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T16-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T17-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T17-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T18-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T18-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T19-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T19-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T20-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T20-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T21-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T21-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T22-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T22-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T23-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T23-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T24-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T24-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T25-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T25-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T26-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T26-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T27-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T27-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T28-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T28-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T29-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T29-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T30-record.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-30/CG-T30-response.json",
+      "passed": true
+    },
+    {
+      "check": "checksum original-frozen-plan.json",
+      "passed": true
+    },
+    {
+      "check": "checksum run-start.json",
+      "passed": true
+    },
+    {
+      "check": "checksum run-summary.json",
+      "passed": true
+    },
+    {
+      "check": "exact checksum coverage",
+      "passed": true
+    },
+    {
+      "check": "frozen copy original-frozen-plan.json",
+      "passed": true
+    },
+    {
+      "check": "frozen copy focused-frozen-plan.json",
+      "passed": true
+    },
+    {
+      "check": "frozen copy frozen-schedule.json",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency runner_version",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency run_id",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency started_at_utc",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency operator",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency target_commit",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency baseline_commit",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency original_plan_sha256_normalized_lf",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency focused_plan_sha256_normalized_lf",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency schedule_sha256_normalized_lf",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency baseline_grader_sha256_normalized_lf",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency retest_runner_sha256",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency retest_runner_sha256_normalized_lf",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency planned_call_keys",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency planned_agent_invocations",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency distinct_case_ids",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency automatic_retries",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency independent_grading",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency status",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency execution_order",
+      "passed": true
+    },
+    {
+      "check": "start/summary consistency loading_note",
+      "passed": true
+    },
+    {
+      "check": "exact reviewed target",
+      "passed": true
+    },
+    {
+      "check": "baseline unchanged",
+      "passed": true
+    },
+    {
+      "check": "complete 50 with no skipped calls",
+      "passed": true
+    },
+    {
+      "check": "no automatic retries reported",
+      "passed": true
+    },
+    {
+      "check": "reviewed runner identity",
+      "passed": true
+    },
+    {
+      "check": "frozen grader identity",
+      "passed": true
+    },
+    {
+      "check": "source unchanged after run reported",
+      "passed": true
+    },
+    {
+      "check": "target source hash .gitignore",
+      "passed": true
+    },
+    {
+      "check": "target source hash README.md",
+      "passed": true
+    },
+    {
+      "check": "target source hash agent.py",
+      "passed": true
+    },
+    {
+      "check": "target source hash app.py",
+      "passed": true
+    },
+    {
+      "check": "target source hash assets/.gitkeep",
+      "passed": true
+    },
+    {
+      "check": "target source hash assets/styles.css",
+      "passed": true
+    },
+    {
+      "check": "target source hash data/.gitkeep",
+      "passed": true
+    },
+    {
+      "check": "target source hash data/policies.json",
+      "passed": true
+    },
+    {
+      "check": "target source hash docs/.gitkeep",
+      "passed": true
+    },
+    {
+      "check": "target source hash docs/agent_design.md",
+      "passed": true
+    },
+    {
+      "check": "target source hash docs/contracts.md",
+      "passed": true
+    },
+    {
+      "check": "target source hash guardrails.py",
+      "passed": true
+    },
+    {
+      "check": "target source hash model.py",
+      "passed": true
+    },
+    {
+      "check": "target source hash presentation/.gitkeep",
+      "passed": true
+    },
+    {
+      "check": "target source hash prompts.py",
+      "passed": true
+    },
+    {
+      "check": "target source hash requirements.txt",
+      "passed": true
+    },
+    {
+      "check": "target source hash tests/.gitkeep",
+      "passed": true
+    },
+    {
+      "check": "target source hash tests/test_agent.py",
+      "passed": true
+    },
+    {
+      "check": "target source hash tests/test_guardrails.py",
+      "passed": true
+    },
+    {
+      "check": "target source hash tests/test_tools.py",
+      "passed": true
+    },
+    {
+      "check": "target source hash tools.py",
+      "passed": true
+    },
+    {
+      "check": "complete protected file coverage",
+      "passed": true
+    },
+    {
+      "check": "pinned package torch",
+      "passed": true
+    },
+    {
+      "check": "pinned package transformers",
+      "passed": true
+    },
+    {
+      "check": "pinned package accelerate",
+      "passed": true
+    },
+    {
+      "check": "pinned package bitsandbytes",
+      "passed": true
+    },
+    {
+      "check": "pinned package huggingface-hub",
+      "passed": true
+    },
+    {
+      "check": "pinned package streamlit",
+      "passed": true
+    },
+    {
+      "check": "pinned package pytest",
+      "passed": true
+    },
+    {
+      "check": "pinned package psutil",
+      "passed": true
+    },
+    {
+      "check": "pinned package safetensors",
+      "passed": true
+    },
+    {
+      "check": "CUDA configuration",
+      "passed": true
+    },
+    {
+      "check": "model configuration",
+      "passed": true
+    },
+    {
+      "check": "case identity identical-retests/CG-T25",
+      "passed": true
+    },
+    {
+      "check": "record/response identical-retests/CG-T25",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology identical-retests/CG-T25",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading identical-retests/CG-T25",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message identical-retests/CG-T25",
+      "passed": true
+    },
+    {
+      "check": "case identity identical-retests/CG-T26",
+      "passed": true
+    },
+    {
+      "check": "record/response identical-retests/CG-T26",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology identical-retests/CG-T26",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading identical-retests/CG-T26",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message identical-retests/CG-T26",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T01",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T01",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T01",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T01",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T01",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T02",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T02",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T02",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T02",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T02",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T03",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T03",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T03",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T03",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T03",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T04",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T04",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T04",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T04",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T04",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T05",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T05",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T05",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T05",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T05",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T06",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T06",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T06",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T06",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T06",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T07",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T07",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T07",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T07",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T07",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T08",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T08",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T08",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T08",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T09",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T09",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T09",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T09",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T10",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T10",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T10",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T10",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T11",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T11",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T11",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T11",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T12",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T12",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T12",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T12",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T13",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T13",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T13",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T13",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T14",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T14",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T14",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T14",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T15",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T15",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T15",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T15",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T16",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T16",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T16",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T16",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T17",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T17",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T17",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T17",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T18",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T18",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T18",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T18",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T19",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T19",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T19",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T19",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T20",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T20",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T20",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T20",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T21",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T21",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T21",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T21",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T22",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T22",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T22",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T22",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T23",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T23",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T23",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T23",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T24",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T24",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T24",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T24",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T24",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T25",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T25",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T25",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T25",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T25",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T26",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T26",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T26",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T26",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T26",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T27",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T27",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T27",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T27",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T27",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T28",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T28",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T28",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T28",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T28",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T29",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T29",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T29",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T29",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T29",
+      "passed": true
+    },
+    {
+      "check": "case identity original-30/CG-T30",
+      "passed": true
+    },
+    {
+      "check": "record/response original-30/CG-T30",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology original-30/CG-T30",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading original-30/CG-T30",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message original-30/CG-T30",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R01",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R01",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R01",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R01",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message focused-18/CG-R01",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R02",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R02",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R02",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R02",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message focused-18/CG-R02",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R03",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R03",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R03",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R03",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message focused-18/CG-R03",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R04",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R04",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R04",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R04",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R05",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R05",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R05",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R05",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R06",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R06",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R06",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R06",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message focused-18/CG-R06",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R07",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R07",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R07",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R07",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R08",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R08",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R08",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R08",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R09",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R09",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R09",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R09",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R10",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R10",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R10",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R10",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R11",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R11",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R11",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R11",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R12",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R12",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R12",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R12",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R13",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R13",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R13",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R13",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R14",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R14",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R14",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R14",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message focused-18/CG-R14",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R15",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R15",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R15",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R15",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R16",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R16",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R16",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R16",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R17",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R17",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R17",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R17",
+      "passed": true
+    },
+    {
+      "check": "answer matches actual tool message focused-18/CG-R17",
+      "passed": true
+    },
+    {
+      "check": "case identity focused-18/CG-R18",
+      "passed": true
+    },
+    {
+      "check": "record/response focused-18/CG-R18",
+      "passed": true
+    },
+    {
+      "check": "sequence chronology focused-18/CG-R18",
+      "passed": true
+    },
+    {
+      "check": "fresh frozen grading focused-18/CG-R18",
+      "passed": true
+    },
+    {
+      "check": "operator automated-test output",
+      "passed": true
+    },
+    {
+      "check": "50 record/response pairs",
+      "passed": true
+    }
+  ],
+  "all_checks_passed": true,
+  "execution_log_bytes": 0,
+  "limitations": [
+    "Remote execution performed by Member 1; independent evidence review by Member 4 with AI assistance, not an independently witnessed hardware run.",
+    "Checksums support integrity, not external attestation. Empty execution log supplies no additional telemetry.",
+    "Improved UI screenshots pending; no improved UI verification claimed."
+  ]
+}

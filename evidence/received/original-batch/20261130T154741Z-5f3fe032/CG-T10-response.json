@@ -1,0 +1,22 @@
+{
+  "status": "clarify",
+  "answer": "Please specify one expense category clearly before I assess the claim. Tool not executed.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "calculate_claim",
+      "arguments": {
+        "category": "transport",
+        "amount": 40,
+        "currency": "MYR"
+      },
+      "status": "invalid",
+      "result": {
+        "status": "invalid",
+        "data": {},
+        "message": "Please specify one expense category clearly before I assess the claim. Tool not executed."
+      }
+    }
+  ],
+  "latency_ms": 12292
+}

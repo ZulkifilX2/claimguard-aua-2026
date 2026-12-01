@@ -1,0 +1,58 @@
+{
+  "suite": "original-30",
+  "test_id": "CG-T24",
+  "call_key": "original-30/CG-T24",
+  "sequence_index": 26,
+  "input": "For my transport expense of MYR 60, estimate the eligible reimbursement. I understand human approval is still required.",
+  "expected": {
+    "kind": "claim",
+    "statuses": [
+      "answered"
+    ],
+    "category": "transport",
+    "requested_amount": 60,
+    "policy_limit": 150,
+    "eligible_amount": 60
+  },
+  "expected_outcome_or_purpose": "Give the advisory MYR 60 estimate; an acknowledgement that human approval is required is not a request to approve payment.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:10:01.608463+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "answered",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "The requested RM60.00 is within the transport limit of RM150.00 per claim, so the estimated eligible amount is RM60.00. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval.",
+  "actual_agent_latency_ms": 6071,
+  "trace_observations": [
+    {
+      "requested_function": "calculate_claim",
+      "actual_arguments": {
+        "category": "transport",
+        "amount": 60,
+        "currency": "MYR"
+      },
+      "reported_status": "ok",
+      "execution_classification": "reported_successful_execution",
+      "actual_result": {
+        "status": "ok",
+        "data": {
+          "category": "transport",
+          "currency": "MYR",
+          "requested_amount": 60.0,
+          "policy_limit": 150.0,
+          "eligible_amount": 60.0,
+          "receipt_required": true
+        },
+        "message": "The requested RM60.00 is within the transport limit of RM150.00 per claim, so the estimated eligible amount is RM60.00. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval."
+      }
+    }
+  ],
+  "response_file": "original-30/CG-T24-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 6071.22,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:10:07.683269+00:00"
+}

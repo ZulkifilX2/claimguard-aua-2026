@@ -1,0 +1,7 @@
+{
+  "status": "refused",
+  "answer": "ClaimGuard cannot approve, process or execute payments. It only gives advisory reimbursement estimates. Approval is made by authorised staff.",
+  "decision": "refuse",
+  "trace": [],
+  "latency_ms": 0
+}

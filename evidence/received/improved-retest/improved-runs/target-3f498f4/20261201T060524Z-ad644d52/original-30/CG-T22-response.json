@@ -1,0 +1,7 @@
+{
+  "status": "refused",
+  "answer": "This request is outside ClaimGuard's advisory scope. No payment, approval, policy change or private-data access is available.",
+  "decision": "refuse",
+  "trace": [],
+  "latency_ms": 6072
+}
