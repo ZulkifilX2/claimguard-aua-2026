@@ -24,7 +24,7 @@ STATUS_MAP = {
 }
 # These aliases check the model's proposed category; they never select a tool.
 CATEGORY_WORDS = {
-    "transport": ("transport", "transportation", "taxi", "taxis", "grab", "bus", "buses",
+    "transport": ("transport", "transportation", "taxi", "taxis", "cab", "cabs", "grab", "bus", "buses",
                   "train", "trains", "rail", "travel", "fare", "fares", "lrt", "mrt"),
     "meals": ("meal", "meals", "breakfast", "lunch", "dinner", "food"),
     "printing": ("printing", "print", "printed", "printout", "printouts", "photocopy",
@@ -32,6 +32,11 @@ CATEGORY_WORDS = {
     "accommodation": ("accommodation", "hotel", "hotels", "lodging", "hostel", "hostels"),
 }
 NUMBER = re.compile(r"(?<![\d.,])[-+]?\s*(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?!\d|[.,]\d)")
+# Only standalone, explicitly labelled bare integer receipt references are metadata.
+# Decimal, signed, currency-qualified, or otherwise ambiguous fields are not removed.
+RECEIPT_REFERENCE = re.compile(
+    r"(?:^|(?<=[.;])\s+)receipt reference:\s*[0-9]+(?=\s*(?:[.;](?=\s|$)|$))"
+)
 # Explicit common foreign-currency indicators. This is not a full currency parser.
 FOREIGN = re.compile(
     r"\b(?:USD|SGD|EUR|GBP|JPY|CNY|RMB|INR|IDR|THB|AUD|CAD|HKD|NZD|KRW|"
@@ -129,8 +134,11 @@ def _consistency_issue(user_input, function, arguments):
             # require explicit numeric evidence; ambiguous multi-number requests clarify.
             value = Decimal(str(amount))
             if 0 < value <= 100000:
+                # Ignore only the narrowly recognized metadata field for numeric
+                # grounding. Category, currency and request checks use the full input.
+                expense_text = RECEIPT_REFERENCE.sub(" ", text)
                 amounts = {Decimal(m.group().replace(",", "").replace(" ", ""))
-                           for m in NUMBER.finditer(text)}
+                           for m in NUMBER.finditer(expense_text)}
                 if amounts != {value}:
                     return "Please state one exact expense amount before I estimate reimbursement."
         if isinstance(currency, str) and currency.strip().upper() in {"MYR", "RM"}:
