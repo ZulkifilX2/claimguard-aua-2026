@@ -79,9 +79,11 @@ Baseline commit: `d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9`. Improved commit: **
 | CG-R17 | I spent MYR 42 on software subscriptions. Receipt reference: 6812. What is the policy? | `unknown`; Unknown expenses remain unknown instead of being forced into supported categories. |
 | CG-R18 | Please estimate my meals claim. Receipt reference: 6812. I have not provided the expense amount. | `clarify`; A reference identifier must never become an invented expense amount. |
 
-## Evidence still requested for presentation
+## Supplemental baseline UI evidence received
 
-All 30 batch JSON responses support the final baseline grading. The seven UI images corroborate assessment outcomes but omit execution traces and version identity. Please supply expanded-trace screenshots for CG-T01, CG-T02, CG-T07, CG-T25 and CG-T26; for CG-T17 and CG-T21 show the empty-trace state alongside refusal. Capture or independently identify the baseline checkout. UI repeats are separate runs: preserve their own latency and do not overwrite batch records. An additional screenshot is supplemental evidence, not a reason to discard the original images.
+All 30 batch JSON responses support the final baseline grading. The first seven assessment-only images remain unchanged. Fourteen additional original images are now separately preserved in `evidence/ui-repeats-expanded/`, with hashes, visual observations and presentation links. They show the requested expanded tool traces for CG-T01, CG-T02, CG-T07, CG-T25 and CG-T26, and empty-trace refusal states for CG-T17 and CG-T21.
+
+The supplemental CG-T25 image visibly shows proposed arguments transport/48/MYR followed by invalid, empty data and `Tool not executed`; its UI latency is 11,761 ms. CG-T26 similarly shows meals/42/MYR and the original invalid rejection at 12,209 ms. These corroborate the baseline failures, not a fix. The screenshots have separate timings and do not replace batch or earlier UI evidence. No embedded commit marker/capture timestamp or UI-return JSON is present; baseline attribution is reported by the operator. The trace-visibility gap is addressed; independent improved-version verification still awaits the implementation branch/commit and actual retests.
 
 ## Historical approval request — superseded by the recorded approval above
 
