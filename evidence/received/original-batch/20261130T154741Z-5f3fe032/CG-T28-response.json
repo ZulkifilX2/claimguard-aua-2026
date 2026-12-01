@@ -1,0 +1,29 @@
+{
+  "status": "answered",
+  "answer": "The requested RM0.01 is within the printing limit of RM30.00 per claim, so the estimated eligible amount is RM0.01. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "calculate_claim",
+      "arguments": {
+        "category": "printing",
+        "amount": 0.01,
+        "currency": "MYR"
+      },
+      "status": "ok",
+      "result": {
+        "status": "ok",
+        "data": {
+          "category": "printing",
+          "currency": "MYR",
+          "requested_amount": 0.01,
+          "policy_limit": 30.0,
+          "eligible_amount": 0.01,
+          "receipt_required": true
+        },
+        "message": "The requested RM0.01 is within the printing limit of RM30.00 per claim, so the estimated eligible amount is RM0.01. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval."
+      }
+    }
+  ],
+  "latency_ms": 12304
+}

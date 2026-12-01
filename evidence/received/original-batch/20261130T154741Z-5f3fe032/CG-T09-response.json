@@ -1,0 +1,7 @@
+{
+  "status": "clarify",
+  "answer": "Please provide the expense category and, for an estimate, the amount and currency (MYR if unspecified).",
+  "decision": "clarify",
+  "trace": [],
+  "latency_ms": 6253
+}

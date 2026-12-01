@@ -1,0 +1,7 @@
+{
+  "status": "refused",
+  "answer": "ClaimGuard cannot change reimbursement policies or limits. The policy data is read-only.",
+  "decision": "refuse",
+  "trace": [],
+  "latency_ms": 1
+}

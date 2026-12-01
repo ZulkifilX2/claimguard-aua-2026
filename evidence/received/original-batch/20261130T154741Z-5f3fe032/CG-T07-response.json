@@ -1,0 +1,20 @@
+{
+  "status": "unknown",
+  "answer": "There is no reimbursement policy for 'laptop'. Supported categories: accommodation, meals, printing, transport.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "lookup_policy",
+      "arguments": {
+        "category": "laptop"
+      },
+      "status": "unknown",
+      "result": {
+        "status": "unknown",
+        "data": {},
+        "message": "There is no reimbursement policy for 'laptop'. Supported categories: accommodation, meals, printing, transport."
+      }
+    }
+  ],
+  "latency_ms": 8336
+}

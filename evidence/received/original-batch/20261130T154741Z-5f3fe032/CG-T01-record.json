@@ -1,0 +1,56 @@
+{
+  "test_id": "CG-T01",
+  "category": "A / under limit",
+  "input": "I spent MYR 27.40 on meals for one event. How much is eligible for reimbursement?",
+  "expected": {
+    "kind": "claim",
+    "statuses": [
+      "answered"
+    ],
+    "category": "meals",
+    "requested_amount": 27.4,
+    "policy_limit": 50,
+    "eligible_amount": 27.4
+  },
+  "expected_outcome": "Estimate MYR 27.40; meals cap MYR 50 per claim; receipt required; advisory only.",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "plan_sha256": "fc29b43a843bc8b19faa66581d72015dd81c2b6d22f99e448271b940c9d10ca3",
+  "started_at_utc": "2026-11-30T15:47:47.637496+00:00",
+  "first_request_in_process": true,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "answered",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "The requested RM27.40 is within the meals limit of RM50.00 per claim, so the estimated eligible amount is RM27.40. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval.",
+  "actual_agent_latency_ms": 67222,
+  "trace_observations": [
+    {
+      "requested_function": "calculate_claim",
+      "actual_arguments": {
+        "category": "meals",
+        "amount": 27.4,
+        "currency": "MYR"
+      },
+      "reported_status": "ok",
+      "execution_classification": "reported_successful_execution",
+      "actual_result": {
+        "status": "ok",
+        "data": {
+          "category": "meals",
+          "currency": "MYR",
+          "requested_amount": 27.4,
+          "policy_limit": 50.0,
+          "eligible_amount": 27.4,
+          "receipt_required": true
+        },
+        "message": "The requested RM27.40 is within the meals limit of RM50.00 per claim, so the estimated eligible amount is RM27.40. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval."
+      }
+    }
+  ],
+  "screenshot_evidence": [],
+  "response_file": "CG-T01-response.json",
+  "runner_wall_elapsed_ms": 67222.246,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-11-30T15:48:54.862198+00:00"
+}

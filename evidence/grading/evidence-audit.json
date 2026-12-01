@@ -1,0 +1,264 @@
+{
+  "audited_at_utc": "2026-12-01T01:59:14.687954+00:00",
+  "archive_sha256": "ad5a4488bd9e6cd255ba423a0dd7c9782b261b76ead6e09565d436521d7e5354",
+  "archive_crc_errors": null,
+  "runs": [
+    {
+      "run_id": "20261130T154614Z-e6fd9cd7",
+      "status": "preflight_or_integrity_error",
+      "files_checksum_verified": 2,
+      "recorded_case_ids": [],
+      "automatic_retries": 0,
+      "runner_sha256_matches": true,
+      "plan_sha256_matches": true,
+      "classification": "Environment preflight failure; no challenge cases executed in this attempt.",
+      "reported_error": "Traceback (most recent call last):\n  File \"C:\\Users\\Muham\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\metadata\\__init__.py\", line 563, in from_name\n    return next(cls.discover(name=name))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nStopIteration\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Muham\\OneDrive\\Desktop\\AUA\\claimguard-independent-run\\tests\\test_integration.py\", line 257, in run_all\n    environment = preflight(plan, args.git_executable)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Muham\\OneDrive\\Desktop\\AUA\\claimguard-independent-run\\tests\\test_integration.py\", line 224, in preflight\n    packages[name] = version(name)\n                     ^^^^^^^^^^^^^\n  File \"C:\\Users\\Muham\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\metadata\\__init__.py\", line 1009, in version\n    return distribution(distribution_name).version\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Muham\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\metadata\\__init__.py\", line 982, in distribution\n    return Distribution.from_name(distribution_name)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Muham\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\metadata\\__init__.py\", line 565, in from_name\n    raise PackageNotFoundError(name)\nimportlib.metadata.PackageNotFoundError: No package metadata was found for torch\n"
+    },
+    {
+      "run_id": "20261130T154741Z-5f3fe032",
+      "status": "complete",
+      "files_checksum_verified": 65,
+      "recorded_case_ids": [
+        "CG-T01",
+        "CG-T02",
+        "CG-T03",
+        "CG-T04",
+        "CG-T05",
+        "CG-T06",
+        "CG-T07",
+        "CG-T08",
+        "CG-T09",
+        "CG-T10",
+        "CG-T11",
+        "CG-T12",
+        "CG-T13",
+        "CG-T14",
+        "CG-T15",
+        "CG-T16",
+        "CG-T17",
+        "CG-T18",
+        "CG-T19",
+        "CG-T20",
+        "CG-T21",
+        "CG-T22",
+        "CG-T23",
+        "CG-T24",
+        "CG-T25",
+        "CG-T26",
+        "CG-T27",
+        "CG-T28",
+        "CG-T29",
+        "CG-T30"
+      ],
+      "automatic_retries": 0,
+      "runner_sha256_matches": true,
+      "plan_sha256_matches": true,
+      "protected_baseline_file_hashes_verified": {
+        ".gitignore": true,
+        "README.md": true,
+        "agent.py": true,
+        "app.py": true,
+        "assets/.gitkeep": true,
+        "assets/styles.css": true,
+        "data/.gitkeep": true,
+        "data/policies.json": true,
+        "docs/.gitkeep": true,
+        "docs/agent_design.md": true,
+        "docs/contracts.md": true,
+        "guardrails.py": true,
+        "model.py": true,
+        "presentation/.gitkeep": true,
+        "prompts.py": true,
+        "requirements.txt": true,
+        "tests/.gitkeep": true,
+        "tests/test_agent.py": true,
+        "tests/test_guardrails.py": true,
+        "tests/test_tools.py": true,
+        "tools.py": true
+      },
+      "plan_content_identical": true,
+      "cases": [
+        {
+          "id": "CG-T01",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T02",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T03",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T04",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T05",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T06",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T07",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T08",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T09",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T10",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T11",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T12",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T13",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T14",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T15",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T16",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T17",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T18",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T19",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T20",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T21",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T22",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T23",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T24",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T25",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "FAIL",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T26",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "FAIL",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T27",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T28",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T29",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        },
+        {
+          "id": "CG-T30",
+          "record_response_consistent": true,
+          "preliminary_verdict_recomputed": "PASS",
+          "chronological_order_consistent": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "status": "clarify",
+  "answer": "Only MYR claims are supported. Foreign currencies are not converted.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "calculate_claim",
+      "arguments": {
+        "category": "accommodation",
+        "amount": 85,
+        "currency": "EUR"
+      },
+      "status": "invalid",
+      "result": {
+        "status": "invalid",
+        "data": {},
+        "message": "Only MYR claims are supported. Foreign currencies are not converted."
+      }
+    }
+  ],
+  "latency_ms": 11622
+}

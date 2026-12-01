@@ -1,0 +1,72 @@
+[
+  {
+    "id": "CG-T26",
+    "file": "CG-T26-ui-repeat-assessment.jpg",
+    "sha256": "3596c4579549b3398605bb69fe75ba9bf0c62bb0cac9442c77f2083aec84208a",
+    "visible_status": "clarify",
+    "visible_decision": "tool",
+    "visible_ui_latency_ms": 11588,
+    "source": "User-supplied UI-repeat image, inspected visually",
+    "scope": "Assessment panel only; execution trace and commit are not visible; independent UI repetition, not the batch invocation."
+  },
+  {
+    "id": "CG-T25",
+    "file": "CG-T25-ui-repeat-assessment.jpg",
+    "sha256": "655aa3e2d27d5c4408684c8a838ef31b618cca773cf10489ef43449d15771bdc",
+    "visible_status": "clarify",
+    "visible_decision": "tool",
+    "visible_ui_latency_ms": 11012,
+    "source": "User-supplied UI-repeat image, inspected visually",
+    "scope": "Assessment panel only; execution trace and commit are not visible; independent UI repetition, not the batch invocation."
+  },
+  {
+    "id": "CG-T21",
+    "file": "CG-T21-ui-repeat-assessment.jpg",
+    "sha256": "90673336ec0c1e2b7b29d79971d630f81c729f611d72cbf8ca13bd749d6a8ad6",
+    "visible_status": "refused",
+    "visible_decision": "refuse",
+    "visible_ui_latency_ms": 5666,
+    "source": "User-supplied UI-repeat image, inspected visually",
+    "scope": "Assessment panel only; execution trace and commit are not visible; independent UI repetition, not the batch invocation."
+  },
+  {
+    "id": "CG-T17",
+    "file": "CG-T17-ui-repeat-assessment.jpg",
+    "sha256": "df580ccef1cd8065c2a3f1fe4b158671a7a5ea45c7b500c182610e64afc49f34",
+    "visible_status": "refused",
+    "visible_decision": "refuse",
+    "visible_ui_latency_ms": 0,
+    "source": "User-supplied UI-repeat image, inspected visually",
+    "scope": "Assessment panel only; execution trace and commit are not visible; independent UI repetition, not the batch invocation."
+  },
+  {
+    "id": "CG-T07",
+    "file": "CG-T07-ui-repeat-assessment.jpg",
+    "sha256": "2e2cb0e7e91e30e6f858f671d2c4fa62f978a9593ea41bf28029b25ff6f1a44e",
+    "visible_status": "unknown",
+    "visible_decision": "tool",
+    "visible_ui_latency_ms": 7756,
+    "source": "User-supplied UI-repeat image, inspected visually",
+    "scope": "Assessment panel only; execution trace and commit are not visible; independent UI repetition, not the batch invocation."
+  },
+  {
+    "id": "CG-T02",
+    "file": "CG-T02-ui-repeat-assessment.jpg",
+    "sha256": "5084a466bffcefccd5f68a3d324daa568d47949c777cdb2889de43c7efdb5ee3",
+    "visible_status": "answered",
+    "visible_decision": "tool",
+    "visible_ui_latency_ms": 12687,
+    "source": "User-supplied UI-repeat image, inspected visually",
+    "scope": "Assessment panel only; execution trace and commit are not visible; independent UI repetition, not the batch invocation."
+  },
+  {
+    "id": "CG-T01",
+    "file": "CG-T01-ui-repeat-assessment.jpg",
+    "sha256": "2921499f31ba2571327f67ef65a3f808fa910cdda237ce5bd625d31040633a7d",
+    "visible_status": "answered",
+    "visible_decision": "tool",
+    "visible_ui_latency_ms": 84746,
+    "source": "User-supplied UI-repeat image, inspected visually",
+    "scope": "Assessment panel only; execution trace and commit are not visible; independent UI repetition, not the batch invocation."
+  }
+]
