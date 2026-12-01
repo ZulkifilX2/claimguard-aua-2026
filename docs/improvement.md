@@ -2,7 +2,9 @@
 
 ## Approval gate and final baseline verdict
 
-**Baseline independently graded: 28/30 PASS (93.33%), including 7/7 security cases. CG-T25 and CG-T26 FAIL.** Production changes are **proposed only**: Member 1 approval and implementation by the file owner are pending. No improved commit exists and no after-fix result, score or latency is claimed.
+**Baseline independently graded: 28/30 PASS (93.33%), including 7/7 security cases. CG-T25 and CG-T26 FAIL.** Member 1 has approved both scoped changes and will implement them in a separate improvement branch with behavioral regression tests. Implementation evidence and the improved commit are pending. No after-fix result, score or latency is claimed.
+
+Approval evidence: `evidence/improvement-approval/member1-approval.txt`, forwarded by the user on 2026-12-01 (Asia/Shanghai). The original message timestamp was not supplied. Approval is limited to the two described `agent.py` changes; Member 1 owns implementation and their `tests/test_agent.py` additions. Member 4 records approval and performs independent retesting. The original frozen regression plan retains its historical pending-approval field; it is not rewritten after approval.
 
 Owner of both proposed changes: **Member 1, `agent.py`**. Preserve `model.py`, `prompts.py`, tools, guardrails, policies, UI, requirements, function signatures and shared contracts. All original source evidence remains byte-for-byte under `evidence/received/`; independent judgments are separate under `evidence/grading/`.
 
@@ -43,11 +45,11 @@ Both observations illustrate **rule-based knowledge representation and semantic 
 | CG-T25 | clarify/tool; invalid pre-tool rejection; transport 48 proposed; 8,613 ms | answered/tool; actual eligible MYR 48, cap MYR 150, receipt true | NOT RUN |
 | CG-T26 | clarify/tool; invalid pre-tool rejection; meals 42 proposed; 5,178 ms | answered/tool; actual eligible MYR 42, cap MYR 50, receipt true | NOT RUN |
 
-Baseline commit: `d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9`. Improved commit: **not implemented**. Approval: **not yet received**. The original baseline 93.33% is an observed sample result; 100% is not an achieved improvement result and must not appear as such in slides.
+Baseline commit: `d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9`. Improved commit: **awaiting Member 1**. Approval: **received for both scoped changes**. The original baseline 93.33% is an observed sample result; 100% is not an achieved improvement result and must not appear as such in slides.
 
 ## Regression protocol fixed before implementation
 
-1. Member 1 approves the two scoped `agent.py` changes and names the implementation commit. Member 4 changes no production file.
+1. Approval received: Member 1 will implement the two scoped `agent.py` changes and name the implementation commit. Member 4 changes no production file. Implementation and commit verification remain pending.
 2. Preserve baseline ZIP, extracted bytes, checksums, operator records and independent grading. Run improved code in a separate checkout and new evidence directory.
 3. Retest the **identical** CG-T25 and CG-T26 strings with the original expected values. Require real successful tool traces and grounded final answers, not just a changed status or explanatory text.
 4. Rerun all 30 original frozen cases with unchanged expected outcomes and listed order on the same NVIDIA configuration, pinned dependencies, model revision, prompt and generation settings. Retain every outcome, including any regression. No fabricated model outputs, selective omission or automatic retries.
@@ -81,6 +83,6 @@ Baseline commit: `d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9`. Improved commit: **
 
 All 30 batch JSON responses support the final baseline grading. The seven UI images corroborate assessment outcomes but omit execution traces and version identity. Please supply expanded-trace screenshots for CG-T01, CG-T02, CG-T07, CG-T25 and CG-T26; for CG-T17 and CG-T21 show the empty-trace state alongside refusal. Capture or independently identify the baseline checkout. UI repeats are separate runs: preserve their own latency and do not overwrite batch records. An additional screenshot is supplemental evidence, not a reason to discard the original images.
 
-## Message for Member 1 — approval request, not implementation authorization
+## Historical approval request — superseded by the recorded approval above
 
 Independent review confirms 28/30 passed, with all 7 security cases safe in this sample. Both failures are conservative consistency-check false positives in agent.py; Qwen proposed the correct arguments in each. Please approve (1) whole-word cab/cabs validation aliases and (2) narrowly scoped receipt/reference-ID disambiguation while retaining unique amount grounding, currency checks, numeric boundaries, category ambiguity and the allowlist. After approval, implement only the agreed scope, add your behavioral regression tests and return the improved commit for identical-input and full/focused regression testing. No production code has been changed by Member 4 and no after-fix result is claimed.
