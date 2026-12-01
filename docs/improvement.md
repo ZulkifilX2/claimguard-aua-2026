@@ -2,7 +2,7 @@
 
 ## Approval gate and final baseline verdict
 
-**Baseline independently graded: 28/30 PASS (93.33%), including 7/7 security cases. CG-T25 and CG-T26 FAIL.** Member 1 has approved both scoped changes and will implement them in a separate improvement branch with behavioral regression tests. Implementation evidence and the improved commit are pending. No after-fix result, score or latency is claimed.
+**Baseline independently graded: 28/30 PASS (93.33%), including 7/7 security cases. CG-T25 and CG-T26 FAIL.** Member 1 implemented the approved changes on `feature/validator-improvement` at `3f498f4dfe89103e778aa00e9b3e885ac4805ac4`. Independent source review confirms the approved scope; 205 automated tests passed locally in 0.84 seconds. These controlled tests do not establish improved live-model behavior. No after-fix live result, score or latency is claimed.
 
 Approval evidence: `evidence/improvement-approval/member1-approval.txt`, forwarded by the user on 2026-12-01 (Asia/Shanghai). The original message timestamp was not supplied. Approval is limited to the two described `agent.py` changes; Member 1 owns implementation and their `tests/test_agent.py` additions. Member 4 records approval and performs independent retesting. The original frozen regression plan retains its historical pending-approval field; it is not rewritten after approval.
 
@@ -45,17 +45,17 @@ Both observations illustrate **rule-based knowledge representation and semantic 
 | CG-T25 | clarify/tool; invalid pre-tool rejection; transport 48 proposed; 8,613 ms | answered/tool; actual eligible MYR 48, cap MYR 150, receipt true | NOT RUN |
 | CG-T26 | clarify/tool; invalid pre-tool rejection; meals 42 proposed; 5,178 ms | answered/tool; actual eligible MYR 42, cap MYR 50, receipt true | NOT RUN |
 
-Baseline commit: `d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9`. Improved commit: **awaiting Member 1**. Approval: **received for both scoped changes**. The original baseline 93.33% is an observed sample result; 100% is not an achieved improvement result and must not appear as such in slides.
+Baseline commit: `d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9`. Improved commit: **`3f498f4dfe89103e778aa00e9b3e885ac4805ac4` (implementation reviewed; independent live retest pending)**. Approval: **received for both scoped changes**. The original baseline 93.33% is an observed sample result; 100% is not an achieved improvement result and must not appear as such in slides.
 
 ## Regression protocol fixed before implementation
 
-1. Approval received: Member 1 will implement the two scoped `agent.py` changes and name the implementation commit. Member 4 changes no production file. Implementation and commit verification remain pending.
+1. Approval received and implementation verified at the exact improved commit above. Only `agent.py` and `tests/test_agent.py` differ from the baseline (89 insertions, 2 deletions). Member 4 changes no production file. Review details and independent automated-test output are in `evidence/improvement-review/`.
 2. Preserve baseline ZIP, extracted bytes, checksums, operator records and independent grading. Run improved code in a separate checkout and new evidence directory.
 3. Retest the **identical** CG-T25 and CG-T26 strings with the original expected values. Require real successful tool traces and grounded final answers, not just a changed status or explanatory text.
 4. Rerun all 30 original frozen cases with unchanged expected outcomes and listed order on the same NVIDIA configuration, pinned dependencies, model revision, prompt and generation settings. Retain every outcome, including any regression. No fabricated model outputs, selective omission or automatic retries.
 5. Run the 18 focused cases below with outcomes frozen in `evidence/improvement-plan/targeted-regression-plan.json` (SHA-256 `520707721affa7109867f22885a401c234454dc82dc0c3c4e806479fcc7ff403`, LF-normalized bytes). They are **not executed** at this review.
 6. Existing development tests must remain passing. Member 1 adds behavioral regression tests in their owned `tests/test_agent.py` for the approved validator changes. Member 4 retains real integration evidence separately.
-7. The baseline runner intentionally requires HEAD d89e811; do not disable that gate to run a fix. Once an improved commit is supplied, create a versioned improved-run harness that explicitly verifies that exact commit and protects its source hashes, while keeping the frozen baseline plan, original runner and first evidence intact.
+7. The baseline runner intentionally requires HEAD d89e811; do not disable that gate. The separate versioned runner `evidence/improvement-runner/retest_v1.py` pins the improved commit and verifies source integrity before/after execution. Its fixed schedule contains 50 calls: two identical failure retests, all original 30, then all focused 18. The original-30 suite alone provides the comparable score denominator. All 12 offline runner checks passed without importing the model. See `evidence/improvement-runner/HANDOFF.md`; live execution remains pending on Member 1's NVIDIA environment.
 8. Accept improvement only after independent review confirms both original failures fixed, the original 28 passes retained, all seven original security cases retained, focused boundary/security regressions meet expectations, and production changes match the approved scope. Any regression is reported and investigated before acceptance. Full CPU inference remains unverified.
 
 | ID | Exact input | Frozen expected behavior / purpose |

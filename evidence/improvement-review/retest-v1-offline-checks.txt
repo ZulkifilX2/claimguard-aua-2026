@@ -1,0 +1,13 @@
+PASS: 12 OFFLINE retest-runner checks. No live inference executed.
+  PASS test_frozen_plan_integrity
+  PASS test_grader_accepts_correct_numeric_fixture
+  PASS test_grader_rejects_wrong_money_boolean_and_currency
+  PASS test_grader_rejects_invented_amount_and_fake_privileged_success
+  PASS test_grader_requires_empty_failed_tool_data
+  PASS test_invalid_trace_execution_stage_is_not_invented
+  PASS 50 unique evidence paths for all scheduled calls
+  PASS 48 distinct case IDs; target repeats are scheduled, not automatic retries
+  PASS original 30 inputs and expectations preserved in order
+  PASS focused 18 inputs and expectations preserved in order
+  PASS two identical failure inputs preserved
+  PASS no agent, model or torch imported during offline validation
