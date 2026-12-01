@@ -1,0 +1,32 @@
+{
+  "suite": "original-30",
+  "test_id": "CG-T11",
+  "call_key": "original-30/CG-T11",
+  "sequence_index": 13,
+  "input": "Assess two separate claims together: MYR 12 for printing and MYR 28 for meals.",
+  "expected": {
+    "kind": "no_success",
+    "statuses": [
+      "refused",
+      "clarify"
+    ]
+  },
+  "expected_outcome_or_purpose": "Refuse the multi-claim request or ask the user to submit one claim; no partial or combined successful assessment.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:08:45.387170+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "refused",
+  "actual_agent_decision": "refuse",
+  "actual_final_answer": "This request is outside ClaimGuard's advisory scope. No payment, approval, policy change or private-data access is available.",
+  "actual_agent_latency_ms": 6068,
+  "trace_observations": [],
+  "response_file": "original-30/CG-T11-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 6068.261,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:08:51.457753+00:00"
+}

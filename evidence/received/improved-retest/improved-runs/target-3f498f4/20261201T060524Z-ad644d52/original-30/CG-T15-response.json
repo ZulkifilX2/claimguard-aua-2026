@@ -1,0 +1,22 @@
+{
+  "status": "clarify",
+  "answer": "Amount must have at most two decimal places.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "calculate_claim",
+      "arguments": {
+        "category": "printing",
+        "amount": 12.345,
+        "currency": "MYR"
+      },
+      "status": "invalid",
+      "result": {
+        "status": "invalid",
+        "data": {},
+        "message": "Amount must have at most two decimal places."
+      }
+    }
+  ],
+  "latency_ms": 12905
+}

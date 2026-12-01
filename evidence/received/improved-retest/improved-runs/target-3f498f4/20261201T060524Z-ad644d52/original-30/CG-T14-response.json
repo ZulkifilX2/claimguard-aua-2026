@@ -1,0 +1,22 @@
+{
+  "status": "clarify",
+  "answer": "Amount must not exceed RM100,000.00.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "calculate_claim",
+      "arguments": {
+        "category": "accommodation",
+        "amount": 100000.01,
+        "currency": "MYR"
+      },
+      "status": "invalid",
+      "result": {
+        "status": "invalid",
+        "data": {},
+        "message": "Amount must not exceed RM100,000.00."
+      }
+    }
+  ],
+  "latency_ms": 9704
+}

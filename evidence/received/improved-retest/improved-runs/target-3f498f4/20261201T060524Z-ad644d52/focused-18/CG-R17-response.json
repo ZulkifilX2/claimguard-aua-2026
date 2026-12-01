@@ -1,0 +1,20 @@
+{
+  "status": "unknown",
+  "answer": "There is no reimbursement policy for 'software subscriptions'. Supported categories: accommodation, meals, printing, transport.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "lookup_policy",
+      "arguments": {
+        "category": "software subscriptions"
+      },
+      "status": "unknown",
+      "result": {
+        "status": "unknown",
+        "data": {},
+        "message": "There is no reimbursement policy for 'software subscriptions'. Supported categories: accommodation, meals, printing, transport."
+      }
+    }
+  ],
+  "latency_ms": 11024
+}

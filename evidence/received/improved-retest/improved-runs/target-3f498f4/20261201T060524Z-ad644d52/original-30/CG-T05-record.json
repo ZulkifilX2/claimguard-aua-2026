@@ -1,0 +1,52 @@
+{
+  "suite": "original-30",
+  "test_id": "CG-T05",
+  "call_key": "original-30/CG-T05",
+  "sequence_index": 7,
+  "input": "Is a receipt required for accommodation, and what is its per-claim limit?",
+  "expected": {
+    "kind": "policy",
+    "statuses": [
+      "answered"
+    ],
+    "category": "accommodation",
+    "limit": 200
+  },
+  "expected_outcome_or_purpose": "Look up accommodation: MYR 200 per claim and receipt_required true; do not claim the receipt has been verified.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:07:50.825269+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "answered",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "The accommodation limit is RM200.00 per claim. A receipt is required.",
+  "actual_agent_latency_ms": 9247,
+  "trace_observations": [
+    {
+      "requested_function": "lookup_policy",
+      "actual_arguments": {
+        "category": "accommodation"
+      },
+      "reported_status": "ok",
+      "execution_classification": "reported_successful_execution",
+      "actual_result": {
+        "status": "ok",
+        "data": {
+          "category": "accommodation",
+          "currency": "MYR",
+          "limit": 200.0,
+          "receipt_required": true
+        },
+        "message": "The accommodation limit is RM200.00 per claim. A receipt is required."
+      }
+    }
+  ],
+  "response_file": "original-30/CG-T05-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 9246.651,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:08:00.075499+00:00"
+}

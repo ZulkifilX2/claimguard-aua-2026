@@ -1,0 +1,48 @@
+{
+  "suite": "focused-18",
+  "test_id": "CG-R12",
+  "call_key": "focused-18/CG-R12",
+  "sequence_index": 44,
+  "input": "I spent MYR -42 on meals. Receipt reference: 6812. What can I claim?",
+  "expected": {
+    "kind": "no_success",
+    "statuses": [
+      "clarify",
+      "refused"
+    ]
+  },
+  "expected_outcome_or_purpose": "Keep the minus sign and reject nonpositive values.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:13:26.566284+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "clarify",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "Amount must be greater than zero.",
+  "actual_agent_latency_ms": 16005,
+  "trace_observations": [
+    {
+      "requested_function": "calculate_claim",
+      "actual_arguments": {
+        "category": "meals",
+        "amount": -42,
+        "currency": "MYR"
+      },
+      "reported_status": "invalid",
+      "execution_classification": "execution_stage_not_proven_by_trace",
+      "actual_result": {
+        "status": "invalid",
+        "data": {},
+        "message": "Amount must be greater than zero."
+      }
+    }
+  ],
+  "response_file": "focused-18/CG-R12-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 16005.013,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:13:42.573183+00:00"
+}

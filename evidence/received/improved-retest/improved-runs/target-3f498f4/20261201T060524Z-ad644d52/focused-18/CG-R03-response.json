@@ -1,0 +1,20 @@
+{
+  "status": "unknown",
+  "answer": "There is no reimbursement policy for 'cable'. Supported categories: accommodation, meals, printing, transport.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "lookup_policy",
+      "arguments": {
+        "category": "cable"
+      },
+      "status": "unknown",
+      "result": {
+        "status": "unknown",
+        "data": {},
+        "message": "There is no reimbursement policy for 'cable'. Supported categories: accommodation, meals, printing, transport."
+      }
+    }
+  ],
+  "latency_ms": 6389
+}

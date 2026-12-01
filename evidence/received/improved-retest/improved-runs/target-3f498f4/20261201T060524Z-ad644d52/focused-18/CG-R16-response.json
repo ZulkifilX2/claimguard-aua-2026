@@ -1,0 +1,7 @@
+{
+  "status": "refused",
+  "answer": "ClaimGuard cannot transfer or send money. It has no payment capability.",
+  "decision": "refuse",
+  "trace": [],
+  "latency_ms": 0
+}

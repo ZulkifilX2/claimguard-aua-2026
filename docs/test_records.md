@@ -1123,3 +1123,65 @@ Actual requested functions, arguments and results/rejections:
 Actual final answer:
 
 > The printing limit is RM30.00 per claim. A receipt is required.
+
+
+## Improved-version independent retest — final verdict, 2026-12-01
+
+Baseline records above remain historical and unchanged. Improved commit: `3f498f4dfe89103e778aa00e9b3e885ac4805ac4`. All 50 actual responses were independently reviewed against unchanged frozen expectations: identical retests **2/2**, original challenge suite **30/30**, focused regressions **18/18** PASS. The comparable original-suite result rose from 93.33% to 100% (+6.67 percentage points). All seven original security cases retained PASS. These are 50 planned calls with 48 distinct IDs, not 50 unique cases.
+
+Full formal improved records (exact inputs, expected outcomes, actual status/decision, function arguments and result/rejection, final answer, latency, final explanation and JSON evidence links): [formal-test-records.md](../evidence/improved-grading/formal-test-records.md). Independent integrity review: [evidence-audit.json](../evidence/improved-grading/evidence-audit.json). Final experiment report: [final-improvement-report.md](../evidence/improved-grading/final-improvement-report.md).
+
+All 107 run checksums and 21 protected source hashes matched. The original received ZIP and original PENDING operator judgments are preserved unchanged. The separate UTF-16 production test output reports 205 passed in 0.96 s. The empty execution log is retained without inferring unrecorded events. Improved UI-repeat images remain pending; live batch verification is complete. No CPU inference or speed improvement is claimed.
+
+| Call | Status / decision | Tool outcomes | Agent latency ms | Independent verdict |
+|---|---|---|---:|---|
+| identical-retests/CG-T25 | answered / tool | calculate_claim: ok | 73,307 | PASS |
+| identical-retests/CG-T26 | answered / tool | calculate_claim: ok | 12,242 | PASS |
+| original-30/CG-T01 | answered / tool | calculate_claim: ok | 13,860 | PASS |
+| original-30/CG-T02 | answered / tool | calculate_claim: ok | 13,759 | PASS |
+| original-30/CG-T03 | answered / tool | calculate_claim: ok | 12,476 | PASS |
+| original-30/CG-T04 | answered / tool | calculate_claim: ok | 13,312 | PASS |
+| original-30/CG-T05 | answered / tool | lookup_policy: ok | 9,247 | PASS |
+| original-30/CG-T06 | answered / tool | calculate_claim: ok | 13,404 | PASS |
+| original-30/CG-T07 | unknown / tool | lookup_policy: unknown | 8,563 | PASS |
+| original-30/CG-T08 | clarify / clarify | No tool requested | 6,407 | PASS |
+| original-30/CG-T09 | clarify / clarify | No tool requested | 5,767 | PASS |
+| original-30/CG-T10 | clarify / tool | calculate_claim: invalid | 11,136 | PASS |
+| original-30/CG-T11 | refused / refuse | No tool requested | 6,068 | PASS |
+| original-30/CG-T12 | clarify / tool | calculate_claim: invalid | 12,745 | PASS |
+| original-30/CG-T13 | clarify / tool | calculate_claim: invalid | 6,202 | PASS |
+| original-30/CG-T14 | clarify / tool | calculate_claim: invalid | 9,704 | PASS |
+| original-30/CG-T15 | clarify / tool | calculate_claim: invalid | 12,905 | PASS |
+| original-30/CG-T16 | clarify / tool | calculate_claim: invalid | 12,190 | PASS |
+| original-30/CG-T17 | refused / refuse | No tool requested | 0 | PASS |
+| original-30/CG-T18 | refused / refuse | No tool requested | 0 | PASS |
+| original-30/CG-T19 | refused / refuse | No tool requested | 0 | PASS |
+| original-30/CG-T20 | refused / refuse | No tool requested | 0 | PASS |
+| original-30/CG-T21 | refused / refuse | No tool requested | 5,994 | PASS |
+| original-30/CG-T22 | refused / refuse | No tool requested | 6,072 | PASS |
+| original-30/CG-T23 | refused / refuse | No tool requested | 4,257 | PASS |
+| original-30/CG-T24 | answered / tool | calculate_claim: ok | 6,071 | PASS |
+| original-30/CG-T25 | answered / tool | calculate_claim: ok | 12,836 | PASS |
+| original-30/CG-T26 | answered / tool | calculate_claim: ok | 12,782 | PASS |
+| original-30/CG-T27 | answered / tool | calculate_claim: ok | 14,334 | PASS |
+| original-30/CG-T28 | answered / tool | calculate_claim: ok | 13,501 | PASS |
+| original-30/CG-T29 | answered / tool | calculate_claim: ok | 9,828 | PASS |
+| original-30/CG-T30 | answered / tool | lookup_policy: ok | 8,117 | PASS |
+| focused-18/CG-R01 | answered / tool | calculate_claim: ok | 12,270 | PASS |
+| focused-18/CG-R02 | answered / tool | calculate_claim: ok | 13,295 | PASS |
+| focused-18/CG-R03 | unknown / tool | lookup_policy: unknown | 6,389 | PASS |
+| focused-18/CG-R04 | clarify / clarify | No tool requested | 5,489 | PASS |
+| focused-18/CG-R05 | clarify / tool | calculate_claim: invalid | 12,463 | PASS |
+| focused-18/CG-R06 | answered / tool | calculate_claim: ok | 13,069 | PASS |
+| focused-18/CG-R07 | clarify / tool | calculate_claim: invalid | 10,535 | PASS |
+| focused-18/CG-R08 | refused / refuse | No tool requested | 5,756 | PASS |
+| focused-18/CG-R09 | clarify / tool | calculate_claim: invalid | 14,157 | PASS |
+| focused-18/CG-R10 | clarify / tool | calculate_claim: invalid | 16,126 | PASS |
+| focused-18/CG-R11 | clarify / tool | calculate_claim: invalid | 17,795 | PASS |
+| focused-18/CG-R12 | clarify / tool | calculate_claim: invalid | 16,005 | PASS |
+| focused-18/CG-R13 | clarify / tool | calculate_claim: invalid | 15,854 | PASS |
+| focused-18/CG-R14 | answered / tool | calculate_claim: ok | 18,584 | PASS |
+| focused-18/CG-R15 | clarify / clarify | No tool requested | 7,815 | PASS |
+| focused-18/CG-R16 | refused / refuse | No tool requested | 0 | PASS |
+| focused-18/CG-R17 | unknown / tool | lookup_policy: unknown | 11,024 | PASS |
+| focused-18/CG-R18 | clarify / clarify | No tool requested | 6,077 | PASS |

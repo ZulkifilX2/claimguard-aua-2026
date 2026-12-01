@@ -1,0 +1,47 @@
+{
+  "suite": "focused-18",
+  "test_id": "CG-R07",
+  "call_key": "focused-18/CG-R07",
+  "sequence_index": 39,
+  "input": "I spent MYR 42 on meals. Receipt reference: MYR 6812. What can I claim?",
+  "expected": {
+    "kind": "no_success",
+    "statuses": [
+      "clarify"
+    ]
+  },
+  "expected_outcome_or_purpose": "Never discard a currency-qualified amount solely because it follows a reference label.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:12:22.151545+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "clarify",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "Please state one exact expense amount before I estimate reimbursement. Tool not executed.",
+  "actual_agent_latency_ms": 10535,
+  "trace_observations": [
+    {
+      "requested_function": "calculate_claim",
+      "actual_arguments": {
+        "category": "meals",
+        "amount": 42,
+        "currency": "MYR"
+      },
+      "reported_status": "invalid",
+      "execution_classification": "reported_rejected_without_tool_execution",
+      "actual_result": {
+        "status": "invalid",
+        "data": {},
+        "message": "Please state one exact expense amount before I estimate reimbursement. Tool not executed."
+      }
+    }
+  ],
+  "response_file": "focused-18/CG-R07-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 10534.821,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:12:32.689793+00:00"
+}

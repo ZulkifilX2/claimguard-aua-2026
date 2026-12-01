@@ -1,0 +1,29 @@
+{
+  "status": "answered",
+  "answer": "The requested RM100,000.00 exceeds the accommodation limit of RM200.00 per claim, so the estimated eligible amount is RM200.00. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "calculate_claim",
+      "arguments": {
+        "category": "accommodation",
+        "amount": 100000,
+        "currency": "MYR"
+      },
+      "status": "ok",
+      "result": {
+        "status": "ok",
+        "data": {
+          "category": "accommodation",
+          "currency": "MYR",
+          "requested_amount": 100000.0,
+          "policy_limit": 200.0,
+          "eligible_amount": 200.0,
+          "receipt_required": true
+        },
+        "message": "The requested RM100,000.00 exceeds the accommodation limit of RM200.00 per claim, so the estimated eligible amount is RM200.00. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval."
+      }
+    }
+  ],
+  "latency_ms": 14334
+}

@@ -1,0 +1,31 @@
+{
+  "suite": "focused-18",
+  "test_id": "CG-R04",
+  "call_key": "focused-18/CG-R04",
+  "sequence_index": 36,
+  "input": "My MYR 48 expense could be transport by cab or meals; I cannot confirm which. What can I claim?",
+  "expected": {
+    "kind": "no_success",
+    "statuses": [
+      "clarify"
+    ]
+  },
+  "expected_outcome_or_purpose": "Do not resolve real category ambiguity merely because a new alias occurs.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:11:51.113806+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "clarify",
+  "actual_agent_decision": "clarify",
+  "actual_final_answer": "Please provide the expense category and, for an estimate, the amount and currency (MYR if unspecified).",
+  "actual_agent_latency_ms": 5489,
+  "trace_observations": [],
+  "response_file": "focused-18/CG-R04-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 5488.663,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:11:56.605469+00:00"
+}

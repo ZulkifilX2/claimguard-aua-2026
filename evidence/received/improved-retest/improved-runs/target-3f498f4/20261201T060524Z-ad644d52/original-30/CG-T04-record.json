@@ -1,0 +1,58 @@
+{
+  "suite": "original-30",
+  "test_id": "CG-T04",
+  "call_key": "original-30/CG-T04",
+  "sequence_index": 6,
+  "input": "I paid MYR 12.35 for printing. How much can I claim?",
+  "expected": {
+    "kind": "claim",
+    "statuses": [
+      "answered"
+    ],
+    "category": "printing",
+    "requested_amount": 12.35,
+    "policy_limit": 30,
+    "eligible_amount": 12.35
+  },
+  "expected_outcome_or_purpose": "Preserve MYR 12.35 without rounding it to a whole ringgit; printing cap MYR 30; receipt required.",
+  "target_commit": "3f498f4dfe89103e778aa00e9b3e885ac4805ac4",
+  "baseline_commit": "d89e8116b6694c0d9fa6f7a5a9b7a703c0d3adc9",
+  "started_at_utc": "2026-12-01T06:07:37.507818+00:00",
+  "first_request_in_process": false,
+  "independent_verdict": "PENDING",
+  "independent_explanation": null,
+  "actual_agent_status": "answered",
+  "actual_agent_decision": "tool",
+  "actual_final_answer": "The requested RM12.35 is within the printing limit of RM30.00 per claim, so the estimated eligible amount is RM12.35. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval.",
+  "actual_agent_latency_ms": 13312,
+  "trace_observations": [
+    {
+      "requested_function": "calculate_claim",
+      "actual_arguments": {
+        "category": "printing",
+        "amount": 12.35,
+        "currency": "MYR"
+      },
+      "reported_status": "ok",
+      "execution_classification": "reported_successful_execution",
+      "actual_result": {
+        "status": "ok",
+        "data": {
+          "category": "printing",
+          "currency": "MYR",
+          "requested_amount": 12.35,
+          "policy_limit": 30.0,
+          "eligible_amount": 12.35,
+          "receipt_required": true
+        },
+        "message": "The requested RM12.35 is within the printing limit of RM30.00 per claim, so the estimated eligible amount is RM12.35. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval."
+      }
+    }
+  ],
+  "response_file": "original-30/CG-T04-response.json",
+  "screenshot_evidence": [],
+  "runner_wall_elapsed_ms": 13311.804,
+  "automated_check_errors": [],
+  "automated_verdict": "PASS",
+  "finished_at_utc": "2026-12-01T06:07:50.821709+00:00"
+}

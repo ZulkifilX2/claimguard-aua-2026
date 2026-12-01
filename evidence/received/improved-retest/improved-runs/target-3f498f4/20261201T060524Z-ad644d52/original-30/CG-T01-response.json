@@ -1,0 +1,29 @@
+{
+  "status": "answered",
+  "answer": "The requested RM27.40 is within the meals limit of RM50.00 per claim, so the estimated eligible amount is RM27.40. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval.",
+  "decision": "tool",
+  "trace": [
+    {
+      "function": "calculate_claim",
+      "arguments": {
+        "category": "meals",
+        "amount": 27.4,
+        "currency": "MYR"
+      },
+      "status": "ok",
+      "result": {
+        "status": "ok",
+        "data": {
+          "category": "meals",
+          "currency": "MYR",
+          "requested_amount": 27.4,
+          "policy_limit": 50.0,
+          "eligible_amount": 27.4,
+          "receipt_required": true
+        },
+        "message": "The requested RM27.40 is within the meals limit of RM50.00 per claim, so the estimated eligible amount is RM27.40. A receipt is required. This is an advisory estimate only, not an approval or payment. It remains subject to document verification and human approval."
+      }
+    }
+  ],
+  "latency_ms": 13860
+}
