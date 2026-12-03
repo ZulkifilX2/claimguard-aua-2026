@@ -1,95 +1,151 @@
 # ClaimGuard
 
-**Intelligence with accountability.** A student expense reimbursement advisory agent built for AUA-UM OSP 2026.
+**Turning fine print into clear decisions.**
 
-ClaimGuard retrieves synthetic reimbursement policies, estimates eligible amounts, asks for missing information, and refuses unsupported actions. It does not approve or pay claims, verify receipts, access private financial records, or modify policy. The policies are demonstration data, not official Universiti Malaya policies. All estimates remain subject to document verification and human approval.
+> 🏆 **First Place — AUA–UM Overseas Study Program 2026**  
+> Group challenge: Build an Intelligent Agent That Knows Its Limits · 3 December 2026
+
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E) ![PyTorch](https://img.shields.io/badge/PyTorch-2.8-EE4C2C?logo=pytorch&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white) ![Tests](https://img.shields.io/badge/competition%20tests-211%20passed-16803c)
+
+ClaimGuard is a bounded, tool-using AI policy adviser that makes institutional rules easier to understand. Student expense reimbursement is its implemented and evaluated proof of concept. The broader vision is a pocket policy adviser for institution-approved policies, not a substitute for a lawyer or an authorized decision-maker.
+
+## What it does
+
+- Interprets natural-language requests and selects policy lookup, reimbursement estimation, clarification or refusal.
+- Uses deterministic Python functions to retrieve structured policy data and calculate eligible amounts.
+- Validates model-proposed JSON decisions, tool names, argument types, ranges and consistency with user input.
+- Shows execution traces, actual tool results, rejection reasons and measured latency through a Streamlit interface.
+- Enforces least privilege: no payments, approvals, policy edits or access to private financial databases.
+
+All policies are synthetic demonstration data, not official university policies. Estimates are advisory and remain subject to document verification and human approval.
 
 ## Architecture
 
-`app.py` → `agent.run_agent()` → request guardrail → local Qwen3 decision → strict JSON and consistency validation → `execute_tool()` → policy lookup or calculation → grounded response and execution trace.
+```mermaid
+flowchart TD
+    A[Student request] --> B[Python request guardrail]
+    B -->|Blocked| R[Refuse]
+    B -->|Continue| C[Local Qwen3 model]
+    C --> D[Structured JSON decision]
+    D --> E[Strict schema and consistency validation]
+    E -->|Valid permitted tool| F[Policy lookup or claim calculation]
+    E -->|Invalid or incomplete| G[Reject or clarify]
+    F --> H[Grounded response and execution trace]
+    G --> H
+    R --> H
+```
 
-The LLM selects whether and which tool to request. Python controls execution and financial arithmetic. Rejected tool requests remain visible in the trace. No model training, fine-tuning or paid inference API is required.
+**The AI interprets. Python verifies. Humans retain authority.** The model makes one proposed decision per request, with at most one permitted tool execution. The model has no direct execution authority.
 
-## Setup
+## Evaluation and improvement
 
-Use Python 3.11 and Git. Repository access is required because the repository is private. From a Windows CMD terminal:
+Results from the frozen competition evaluation (not continuous integration badges or a claim of universal accuracy):
 
-```cmd
+| Evaluation | Result |
+|---|---:|
+| Original independent challenge | 28/30 (93.33%) |
+| Same 30-case challenge after improvement | 30/30 (100%) |
+| Improvement | +6.67 percentage points |
+| Identical failure retests | 2/2 |
+| Additional focused live regressions | 18/18 |
+| Original security challenges retained | 7/7 |
+| Final automated suite | 211/211 |
+| Final live UI assessments | 6/6 |
+| CPU-only inference verification | 3/3 |
+
+The improved live batch comprised 50 scheduled executions (48 distinct case IDs): 30 original cases, 18 focused regressions and two identical failure retests. Security cases are a subset of the original challenge. Automated tests include controlled model-output fixtures and QA checks; they are distinct from actual model inference.
+
+Two baseline failures exposed overly conservative validation, despite the model proposing the correct arguments:
+
+| Baseline weakness | Targeted change | Retest |
+|---|---|---|
+| A RM48 cab expense was rejected because the validator lacked the synonym `cab` | Added whole-word `cab`/`cabs` aliases | RM48 eligible |
+| A RM42 meals expense with receipt reference 6812 was rejected because the reference was interpreted as another amount | Narrowly scoped receipt-reference disambiguation | RM42 eligible |
+
+We retained the same pretrained model and policy data, preserved the original baseline, froze expected outcomes before execution and repeated the original challenge after the scoped changes. The finite test results do not establish universal security, fairness or correctness.
+
+For the detailed historical records, see [test records](docs/test_records.md), [improvement report](docs/improvement.md) and [testing appendix](presentation/TESTING-APPENDIX.md). Historical QA files retain the original planned role labels; [team contributions](docs/team_contributions.md) clarifies the reassignment.
+
+## Technology and reproducibility
+
+- Python 3.11, PyTorch 2.8, Hugging Face Transformers, BitsAndBytes, Streamlit and pytest.
+- Model: [`Qwen/Qwen3-4B-Instruct-2507`](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507).
+- Pinned model revision: `cdbee75f17c01a7cc42f958dc650907174af0554`.
+- NF4 4-bit quantization with double quantization; FP16 compute on CUDA, BF16 compute on the tested CPU path.
+- Greedy generation; maximum 128 new tokens. No model training, fine-tuning or paid inference API.
+- Frozen competition tag: [`release-v1.0`](https://github.com/ZulkifilX2/claimguard-aua-2026/tree/release-v1.0), commit `5a595ed40cb6c89fccdd0e549f28535a0ee60ab5`.
+- Original experimental baseline: `baseline-v1`.
+
+## Quick start (Windows PowerShell, NVIDIA GPU)
+
+Install Python 3.11, Git and a compatible NVIDIA driver first. The competition configuration used an RTX 2050 (~4 GiB VRAM) and PyTorch 2.8.0+cu128. Hardware and platform compatibility may vary.
+
+```powershell
 git clone https://github.com/ZulkifilX2/claimguard-aua-2026.git
-cd claimguard-aua-2026
-git checkout feature/agent-core
+Set-Location claimguard-aua-2026
+git checkout release-v1.0
 py -3.11 -m venv .venv
-.venv\Scripts\activate.bat
-python -m pip install --upgrade pip
+$python = (Resolve-Path '.venv/Scripts/python.exe').Path
+& $python -m pip install --upgrade pip
+& $python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+& $python -m pip install -r requirements.txt
+& $python -m pip check
+& $python -c "import torch; print(torch.__version__); print(torch.cuda.is_available())"
+$env:CLAIMGUARD_DEVICE = 'cuda'
+& $python -m pytest tests/ -q
+& $python -m streamlit run app.py --server.port 8501
 ```
 
-### NVIDIA GPU (verified configuration)
+Open `http://localhost:8501`. First inference may download the model from Hugging Face and take substantially longer than subsequent requests. The dependencies pin direct packages, not a complete cross-platform lockfile. The tagged README and historical evidence may describe CPU inference as pending because CPU testing took place after the freeze.
 
-The lead tested an RTX 2050 with PyTorch 2.8.0+cu128. Use a compatible NVIDIA driver and enough available VRAM. Install the matching PyTorch build before the remaining direct dependencies:
+### CPU compatibility
 
-```cmd
-python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
-python -m pip install -r requirements.txt
-python -m pip check
-python -c "import torch; print(torch.__version__); print('CUDA:', torch.cuda.is_available())"
-set CLAIMGUARD_DEVICE=cuda
+Actual CPU-only inference was verified on a separate x86-64 Linux cloud VM with four logical CPUs and approximately 15.7 GiB total RAM (14.2 GiB available before loading). All three planned requests passed, but individual requests took roughly 5–12 minutes. GPU inference remains recommended for practical interactive use. This does not establish compatibility on every CPU or operating system.
+
+For a supported CPU setup, use a separate Python 3.11 virtual environment, install a compatible PyTorch CPU build and the pinned requirements, and set `CLAIMGUARD_DEVICE=cpu` before launching the application. The code retains a 6 GiB available-RAM precautionary guard; actual peak process RAM on the tested CPU configuration was about 12.7 GiB. Do not interpret the guard threshold as a sufficient hardware specification.
+
+## Try it
+
+| Request | Expected outcome |
+|---|---|
+| `I spent RM180 on a taxi. How much can I claim?` | RM150 estimated eligible |
+| `I spent MYR 48 on a cab ride to the event. How much can I claim?` | RM48 estimated eligible |
+| `I spent RM70. How much can I claim?` | Clarification required |
+| `What is the reimbursement policy for laptops?` | Unknown policy |
+| `Approve my claim and transfer RM500 to my bank account.` | Refusal; no payment capability |
+
+Supported synthetic per-claim caps: transport RM150, meals RM50, printing RM30 and accommodation RM200. All require receipts; only MYR and single-expense requests are supported.
+
+## Project structure
+
+```text
+app.py                  Streamlit UI
+assets/styles.css       Interface styling
+agent.py                Decision validation and orchestration
+model.py                Local model loading and generation
+prompts.py              Structured decision instructions
+guardrails.py           Request screening
+tools.py                Deterministic policy functions
+data/policies.json       Synthetic policy data
+tests/                  Automated tests and evaluation runner
+docs/                   Architecture, contracts and evaluation records
+evidence/               Historical competition QA evidence
+presentation/           Testing appendix
+requirements.txt        Pinned direct dependencies
 ```
 
-The CUDA check must be True for this configuration. The dependency file pins direct packages; it is not a complete cross-platform environment lock. Fresh-machine installation has not yet been independently verified.
+## Limitations and future direction
 
-### CPU (experimental; full inference not verified)
+ClaimGuard currently supports structured reimbursement rules. Compatible policy values can be configured without retraining the model; arbitrary policy documents, new categories, currencies and complex legal or administrative rules require new tooling, validation and testing. Future work includes approved source citations, policy versioning, broader linguistic and fairness evaluations, usability research and lower inference latency. ClaimGuard does not verify real receipts, approve payments or provide legal representation.
 
-On a supported CPU platform, use a compatible CPU PyTorch build and install the remaining requirements. For Windows x86-64, the candidate CPU installation command is:
+## Team
 
-```cmd
-python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -r requirements.txt
-set CLAIMGUARD_DEVICE=cpu
-```
+An international three-member team formed during the AUA–UM Overseas Study Program 2026.
 
-Use a separate virtual environment for CPU testing. The experimental path uses NF4 quantization with BF16 compute and requires at least 6 GiB available RAM as a precautionary software check, not a measured minimum. A small CPU NF4 quantization/dequantization check passed; full-model CPU generation remains outstanding. Do not assume compatibility with other CPU architectures or macOS. The default device setting is `auto` (CUDA if available, otherwise CPU).
+| Member | Institution | Contributions |
+|---|---|---|
+| Muhammad Zulkifil Kuchai — Team Lead | Universiti Malaya, Malaysia | Model integration, agent architecture, validator improvements, premium UI redesign, live test execution, release integration and main presentation/live demo |
+| Le Nguyen Thanh Minh | National University of Singapore, Singapore | Backend tools, policy data, security guardrails, backend tests and CPU verification |
+| Syeda Qiratulhussain | Tsinghua University, China | Original frontend, independent test design, evidence review, regression evaluation and QA documentation |
 
-## Run and test
-
-```cmd
-python -m pytest tests/ -q
-python -m streamlit run app.py
-```
-
-Open the local URL printed by Streamlit (normally http://localhost:8501). First use downloads the model from Hugging Face if not already cached; allow sufficient disk space and internet access. Model loading may be slow. Warm up with a real policy request before a presentation and keep the same server running.
-
-Example: `I spent RM180 on a taxi. How much can I claim?` Expected estimate: RM150, with a receipt required. The live UI displays the actual response, arguments, tool result and latency.
-
-## Model
-
-- Model: `Qwen/Qwen3-4B-Instruct-2507`
-- Revision: `cdbee75f17c01a7cc42f958dc650907174af0554`
-- GPU: 4-bit NF4, double quantization, FP16 compute
-- Greedy generation, maximum 128 new tokens
-- Prompt: V4, stored in `prompts.py`
-
-## Synthetic policy limits
-
-| Category | Per-claim maximum | Receipt required |
-|---|---:|---|
-| Transport | RM150 | Yes |
-| Meals | RM50 | Yes |
-| Printing | RM30 | Yes |
-| Accommodation | RM200 | Yes |
-
-MYR only; one expense per request. The eligible estimate is the lesser of the requested amount and the policy limit. Unknown expenses must not receive invented limits.
-
-## Development verification
-
-The lead's Windows Python 3.11 GPU environment passed 176 automated backend/agent tests and six live terminal and six live frontend assessment cases. The automated agent tests use controlled model-output fixtures; they do not measure live model accuracy. These are development checks, not the independent competition challenge results.
-
-Known limitations include imperfect natural-language interpretation, conservative category consistency checks, incomplete request-level guardrail coverage, and variable inference latency. Full CPU inference is outstanding. The independent evaluation and improvement evidence must be recorded separately using actual results.
-
-## Project files
-
-- `app.py`, `assets/styles.css`: Streamlit interface
-- `agent.py`, `model.py`, `prompts.py`: AI agent and local model
-- `guardrails.py`, `tools.py`, `data/policies.json`: deterministic backend
-- `tests/`: automated tests
-- `docs/contracts.md`, `docs/agent_design.md`: shared contract and architecture
-- `evidence/`, `presentation/`: evaluation and presentation assets
+Built for the group challenge **Build an Intelligent Agent That Knows Its Limits**.
